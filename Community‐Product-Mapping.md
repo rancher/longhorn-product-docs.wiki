@@ -1,0 +1,29 @@
+The following table contains information about content added to and excluded from the product doc.
+
+| Community PR | Product PR | Notes |
+| --- | --- | --- |
+| [1030](https://github.com/longhorn/website/pull/1030) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1031](https://github.com/longhorn/website/pull/1031) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1032](https://github.com/longhorn/website/pull/1032) | N/A | v1.6.4 updates |
+| [1033](https://github.com/longhorn/website/pull/1033) | N/A | v1.6.5 doc creation |
+| [1034](https://github.com/longhorn/website/pull/1034) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1035](https://github.com/longhorn/website/pull/1035) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1036](https://github.com/longhorn/website/pull/1036) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1037](https://github.com/longhorn/website/pull/1037) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1038](https://github.com/longhorn/website/pull/1038) | [178](https://github.com/rancher/longhorn-product-docs/pull/178) | |
+| [1039](https://github.com/longhorn/website/pull/1039) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1040](https://github.com/longhorn/website/pull/1040) | N/A | KB article |
+| [1041](https://github.com/longhorn/website/pull/1041) | [178](https://github.com/rancher/longhorn-product-docs/pull/178) | |
+| [1042](https://github.com/longhorn/website/pull/1042) | [181](https://github.com/rancher/longhorn-product-docs/pull/181) | |
+| [1043](https://github.com/longhorn/website/pull/1043) | N/A | PR closed |
+| [1044](https://github.com/longhorn/website/pull/1044) | [179](https://github.com/rancher/longhorn-product-docs/pull/179) | |
+| [1045](https://github.com/longhorn/website/pull/1045) | Pending | |
+| [1046](https://github.com/longhorn/website/pull/1046) | N/A | v1.8.1 doc creation |
+| [1047](https://github.com/longhorn/website/pull/1047) | Pending | |
+| [1048](https://github.com/longhorn/website/pull/1048) | [179](https://github.com/rancher/longhorn-product-docs/pull/179) | |
+| [1049](https://github.com/longhorn/website/pull/1049) | Pending | |
+| [1050](https://github.com/longhorn/website/pull/1050) | N/A | Navigation changes |
+| [1051](https://github.com/longhorn/website/pull/1051) | [179](https://github.com/rancher/longhorn-product-docs/pull/179) | |
+| [1052](https://github.com/longhorn/website/pull/1052) | Pending | |
+| [1053](https://github.com/longhorn/website/pull/1053) | N/A | KB article |
+| [1054](https://github.com/longhorn/website/pull/1054) | N/A | Formatting changes |
