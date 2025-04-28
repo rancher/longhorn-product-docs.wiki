@@ -28,8 +28,18 @@ The following table contains information about content added to and excluded fro
 | [1053](https://github.com/longhorn/website/pull/1053) | N/A | KB article |
 | [1054](https://github.com/longhorn/website/pull/1054) | N/A | Formatting changes |
 | [1055](https://github.com/longhorn/website/pull/1055) | [192](https://github.com/rancher/longhorn-product-docs/pull/192) | |
-| [1056](https://github.com/longhorn/website/pull/1056) | | DONE |
-| [1057](https://github.com/longhorn/website/pull/1057) | | DONE |
+| [1056](https://github.com/longhorn/website/pull/1056) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
+| [1057](https://github.com/longhorn/website/pull/1057) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1058](https://github.com/longhorn/website/pull/1058) | | Quite Long PR |
-| [1059](https://github.com/longhorn/website/pull/1059) | | DONE |
+| [1059](https://github.com/longhorn/website/pull/1059) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1060](https://github.com/longhorn/website/pull/1060) | | Quite Long PR |
+| [1061](https://github.com/longhorn/website/pull/1061) | | |
+| [1062](https://github.com/longhorn/website/pull/1062) | | |
+| [1063](https://github.com/longhorn/website/pull/1063) | | |
+| [1064](https://github.com/longhorn/website/pull/1064) | | |
+| [1065](https://github.com/longhorn/website/pull/1065) | | |
+| [1066](https://github.com/longhorn/website/pull/1066) | | |
+| [1067](https://github.com/longhorn/website/pull/1067) | | |
+| [1068](https://github.com/longhorn/website/pull/1068) | | |
+| [1069](https://github.com/longhorn/website/pull/1069) | | |
+| [1070](https://github.com/longhorn/website/pull/1070) | | |
