@@ -2,7 +2,7 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1030](https://github.com/longhorn/website/pull/1030) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
+| [1030](https://github.com/longhorn/website/pull/1030) | [177](https://github.com/rancher/longhorn-product-docs/pull/177), [191](https://github.com/rancher/longhorn-product-docs/pull/191) | |
 | [1031](https://github.com/longhorn/website/pull/1031) | [177](https://github.com/rancher/longhorn-product-docs/pull/177) | |
 | [1032](https://github.com/longhorn/website/pull/1032) | N/A | v1.6.4 updates |
 | [1033](https://github.com/longhorn/website/pull/1033) | N/A | v1.6.5 doc creation |
@@ -24,6 +24,6 @@ The following table contains information about content added to and excluded fro
 | [1049](https://github.com/longhorn/website/pull/1049) | Pending | |
 | [1050](https://github.com/longhorn/website/pull/1050) | N/A | Navigation changes |
 | [1051](https://github.com/longhorn/website/pull/1051) | [179](https://github.com/rancher/longhorn-product-docs/pull/179) | |
-| [1052](https://github.com/longhorn/website/pull/1052) | Pending | |
+| [1052](https://github.com/longhorn/website/pull/1052) | [190](https://github.com/rancher/longhorn-product-docs/pull/190) | |
 | [1053](https://github.com/longhorn/website/pull/1053) | N/A | KB article |
 | [1054](https://github.com/longhorn/website/pull/1054) | N/A | Formatting changes |
