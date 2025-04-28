@@ -27,3 +27,9 @@ The following table contains information about content added to and excluded fro
 | [1052](https://github.com/longhorn/website/pull/1052) | [190](https://github.com/rancher/longhorn-product-docs/pull/190) | |
 | [1053](https://github.com/longhorn/website/pull/1053) | N/A | KB article |
 | [1054](https://github.com/longhorn/website/pull/1054) | N/A | Formatting changes |
+| [1055](https://github.com/longhorn/website/pull/1055) | | |
+| [1056](https://github.com/longhorn/website/pull/1056) | | |
+| [1057](https://github.com/longhorn/website/pull/1057) | | |
+| [1058](https://github.com/longhorn/website/pull/1058) | | Quite Long PR |
+| [1059](https://github.com/longhorn/website/pull/1059) | | |
+| [1060](https://github.com/longhorn/website/pull/1060) | | |
