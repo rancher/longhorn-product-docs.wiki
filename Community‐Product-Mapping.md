@@ -30,16 +30,16 @@ The following table contains information about content added to and excluded fro
 | [1055](https://github.com/longhorn/website/pull/1055) | [192](https://github.com/rancher/longhorn-product-docs/pull/192) | |
 | [1056](https://github.com/longhorn/website/pull/1056) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1057](https://github.com/longhorn/website/pull/1057) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
-| [1058](https://github.com/longhorn/website/pull/1058) | | Quite Long PR |
+| [1058](https://github.com/longhorn/website/pull/1058) | Pending | Quite Long PR |
 | [1059](https://github.com/longhorn/website/pull/1059) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
-| [1060](https://github.com/longhorn/website/pull/1060) | | Quite Long PR |
-| [1061](https://github.com/longhorn/website/pull/1061) | | |
-| [1062](https://github.com/longhorn/website/pull/1062) | | |
-| [1063](https://github.com/longhorn/website/pull/1063) | | |
-| [1064](https://github.com/longhorn/website/pull/1064) | | |
-| [1065](https://github.com/longhorn/website/pull/1065) | | |
-| [1066](https://github.com/longhorn/website/pull/1066) | | |
-| [1067](https://github.com/longhorn/website/pull/1067) | | |
-| [1068](https://github.com/longhorn/website/pull/1068) | | |
-| [1069](https://github.com/longhorn/website/pull/1069) | | |
-| [1070](https://github.com/longhorn/website/pull/1070) | | |
+| [1060](https://github.com/longhorn/website/pull/1060) | Pending | Quite Long PR |
+| [1061](https://github.com/longhorn/website/pull/1061) | Pending | |
+| [1062](https://github.com/longhorn/website/pull/1062) | Pending | |
+| [1063](https://github.com/longhorn/website/pull/1063) | Pending | |
+| [1064](https://github.com/longhorn/website/pull/1064) | Pending | |
+| [1065](https://github.com/longhorn/website/pull/1065) | Pending | |
+| [1066](https://github.com/longhorn/website/pull/1066) | Pending | |
+| [1067](https://github.com/longhorn/website/pull/1067) | Pending | |
+| [1068](https://github.com/longhorn/website/pull/1068) | Pending | |
+| [1069](https://github.com/longhorn/website/pull/1069) | Pending | |
+| [1070](https://github.com/longhorn/website/pull/1070) | Pending | |
