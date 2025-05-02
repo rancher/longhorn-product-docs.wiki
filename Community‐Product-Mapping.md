@@ -30,11 +30,11 @@ The following table contains information about content added to and excluded fro
 | [1055](https://github.com/longhorn/website/pull/1055) | [192](https://github.com/rancher/longhorn-product-docs/pull/192) | |
 | [1056](https://github.com/longhorn/website/pull/1056) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1057](https://github.com/longhorn/website/pull/1057) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
-| [1058](https://github.com/longhorn/website/pull/1058) | Pending | Quite Long PR |
+| [1058](https://github.com/longhorn/website/pull/1058) | Pending | Long PR |
 | [1059](https://github.com/longhorn/website/pull/1059) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1060](https://github.com/longhorn/website/pull/1060) | [194](https://github.com/rancher/longhorn-product-docs/pull/194) | |
 | [1061](https://github.com/longhorn/website/pull/1061) | Pending | |
-| [1062](https://github.com/longhorn/website/pull/1062) | Pending | |
+| [1062](https://github.com/longhorn/website/pull/1062) | Pending | Long PR |
 | [1063](https://github.com/longhorn/website/pull/1063) | Pending | |
 | [1064](https://github.com/longhorn/website/pull/1064) | Pending | |
 | [1065](https://github.com/longhorn/website/pull/1065) | Pending | |
