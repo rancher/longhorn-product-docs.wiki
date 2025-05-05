@@ -52,4 +52,19 @@ The following table contains information about content added to and excluded fro
 | [1077](https://github.com/longhorn/website/pull/1077) | [198](https://github.com/rancher/longhorn-product-docs/pull/198) | |
 | [1078](https://github.com/longhorn/website/pull/1078) | N/A | Hugo version update |
 | [1079](https://github.com/longhorn/website/pull/1079) | N/A | Open PR |
-| [1080](https://github.com/longhorn/website/pull/1080) | | |
+| [1080](https://github.com/longhorn/website/pull/1080) | [199](https://github.com/rancher/longhorn-product-docs/pull/199) | |
+| [1081](https://github.com/longhorn/website/pull/1081) | | |
+| [1082](https://github.com/longhorn/website/pull/1082) | | |
+| [1083](https://github.com/longhorn/website/pull/1083) | | |
+| [1084](https://github.com/longhorn/website/pull/1084) | | |
+| [1085](https://github.com/longhorn/website/pull/1085) | | |
+| [1086](https://github.com/longhorn/website/pull/1086) | | |
+| [1087](https://github.com/longhorn/website/pull/1087) | | |
+| [1088](https://github.com/longhorn/website/pull/1088) | | |
+| [1089](https://github.com/longhorn/website/pull/1089) | | |
+| [1090](https://github.com/longhorn/website/pull/1090) | | |
+| [1091](https://github.com/longhorn/website/pull/1091) | | |
+| [1092](https://github.com/longhorn/website/pull/1092) | | |
+| [1093](https://github.com/longhorn/website/pull/1093) | | |
+| [1094](https://github.com/longhorn/website/pull/1094) | | |
+| [1095](https://github.com/longhorn/website/pull/1095) | | |
