@@ -68,3 +68,6 @@ The following table contains information about content added to and excluded fro
 | [1093](https://github.com/longhorn/website/pull/1093) | | |
 | [1094](https://github.com/longhorn/website/pull/1094) | | |
 | [1095](https://github.com/longhorn/website/pull/1095) | | |
+| [1096](https://github.com/longhorn/website/pull/1096) | | |
+| [1097](https://github.com/longhorn/website/pull/1097) | | |
+| [1099](https://github.com/longhorn/website/pull/1099) | | |
