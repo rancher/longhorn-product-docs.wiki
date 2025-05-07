@@ -51,7 +51,7 @@ The following table contains information about content added to and excluded fro
 | [1076](https://github.com/longhorn/website/pull/1076) | [198](https://github.com/rancher/longhorn-product-docs/pull/198) | |
 | [1077](https://github.com/longhorn/website/pull/1077) | [198](https://github.com/rancher/longhorn-product-docs/pull/198) | |
 | [1078](https://github.com/longhorn/website/pull/1078) | N/A | Hugo version update |
-| [1079](https://github.com/longhorn/website/pull/1079) | N/A | Open PR |
+| [1079](https://github.com/longhorn/website/pull/1079) | N/A | PR Closed |
 | [1080](https://github.com/longhorn/website/pull/1080) | [199](https://github.com/rancher/longhorn-product-docs/pull/199) | |
 | [1081](https://github.com/longhorn/website/pull/1081) | [202](https://github.com/rancher/longhorn-product-docs/pull/202) | |
 | [1082](https://github.com/longhorn/website/pull/1082) | [202](https://github.com/rancher/longhorn-product-docs/pull/202) | |
