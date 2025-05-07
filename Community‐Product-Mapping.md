@@ -34,7 +34,7 @@ The following table contains information about content added to and excluded fro
 | [1059](https://github.com/longhorn/website/pull/1059) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1060](https://github.com/longhorn/website/pull/1060) | [194](https://github.com/rancher/longhorn-product-docs/pull/194) | |
 | [1061](https://github.com/longhorn/website/pull/1061) | N/A | No Need |
-| [1062](https://github.com/longhorn/website/pull/1062) | Pending | Long PR |
+| [1062](https://github.com/longhorn/website/pull/1062) | [206](https://github.com/rancher/longhorn-product-docs/pull/206) | |
 | [1063](https://github.com/longhorn/website/pull/1063) | [196](https://github.com/rancher/longhorn-product-docs/pull/196) | |
 | [1064](https://github.com/longhorn/website/pull/1064) | [196](https://github.com/rancher/longhorn-product-docs/pull/196) | |
 | [1065](https://github.com/longhorn/website/pull/1065) | [196](https://github.com/rancher/longhorn-product-docs/pull/196) | |
