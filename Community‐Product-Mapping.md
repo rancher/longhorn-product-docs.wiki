@@ -69,7 +69,7 @@ The following table contains information about content added to and excluded fro
 | [1094](https://github.com/longhorn/website/pull/1094) | [205](https://github.com/rancher/longhorn-product-docs/pull/205) | |
 | [1095](https://github.com/longhorn/website/pull/1095) | [205](https://github.com/rancher/longhorn-product-docs/pull/205) | |
 | [1096](https://github.com/longhorn/website/pull/1096) | [205](https://github.com/rancher/longhorn-product-docs/pull/205) | |
-| [1097](https://github.com/longhorn/website/pull/1097) | | |
+| [1097](https://github.com/longhorn/website/pull/1097) | N/A | Markdown Format Correction |
 | [1098](https://github.com/longhorn/website/pull/1098) | | |
 | [1099](https://github.com/longhorn/website/pull/1099) | | |
 | [1100](https://github.com/longhorn/website/pull/1100) | | |
