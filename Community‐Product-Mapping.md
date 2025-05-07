@@ -61,8 +61,8 @@ The following table contains information about content added to and excluded fro
 | [1086](https://github.com/longhorn/website/pull/1086) | | |
 | [1087](https://github.com/longhorn/website/pull/1087) | | |
 | [1088](https://github.com/longhorn/website/pull/1088) | | |
-| [1089](https://github.com/longhorn/website/pull/1089) | N/A | PR Closed |
-| [1090](https://github.com/longhorn/website/pull/1090) | | |
+| [1089](https://github.com/longhorn/website/pull/1089) | | |
+| [1090](https://github.com/longhorn/website/pull/1090) | N/A | PR Closed |
 | [1091](https://github.com/longhorn/website/pull/1091) | N/A | PR Closed |
 | [1092](https://github.com/longhorn/website/pull/1092) | N/A | PR Closed |
 | [1093](https://github.com/longhorn/website/pull/1093) | | |
