@@ -70,8 +70,8 @@ The following table contains information about content added to and excluded fro
 | [1095](https://github.com/longhorn/website/pull/1095) | [205](https://github.com/rancher/longhorn-product-docs/pull/205) | |
 | [1096](https://github.com/longhorn/website/pull/1096) | [205](https://github.com/rancher/longhorn-product-docs/pull/205) | |
 | [1097](https://github.com/longhorn/website/pull/1097) | N/A | Markdown Format Correction |
-| [1098](https://github.com/longhorn/website/pull/1098) | | |
-| [1099](https://github.com/longhorn/website/pull/1099) | | |
-| [1100](https://github.com/longhorn/website/pull/1100) | | |
-| [1101](https://github.com/longhorn/website/pull/1101) | | |
+| [1098](https://github.com/longhorn/website/pull/1098) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
+| [1099](https://github.com/longhorn/website/pull/1099) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
+| [1100](https://github.com/longhorn/website/pull/1100) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
+| [1101](https://github.com/longhorn/website/pull/1101) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
 | [1102](https://github.com/longhorn/website/pull/1102) | | |
