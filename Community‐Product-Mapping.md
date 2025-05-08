@@ -74,4 +74,7 @@ The following table contains information about content added to and excluded fro
 | [1099](https://github.com/longhorn/website/pull/1099) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
 | [1100](https://github.com/longhorn/website/pull/1100) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
 | [1101](https://github.com/longhorn/website/pull/1101) | [207](https://github.com/rancher/longhorn-product-docs/pull/207) | |
-| [1102](https://github.com/longhorn/website/pull/1102) | | |
+| [1102](https://github.com/longhorn/website/pull/1102) | To be | PR Open |
+| [1103](https://github.com/longhorn/website/pull/1103) | To be | PR Open |
+| [1104](https://github.com/longhorn/website/pull/1104) | To be | PR Open |
+| [1105](https://github.com/longhorn/website/pull/1105) | To be | |
