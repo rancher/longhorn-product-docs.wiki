@@ -31,9 +31,9 @@ The following table contains information about content added to and excluded fro
 | [1056](https://github.com/longhorn/website/pull/1056) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1057](https://github.com/longhorn/website/pull/1057) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
 | [1058](https://github.com/longhorn/website/pull/1058) | N/A | v1.7.4 doc creation |
-| [1059](https://github.com/longhorn/website/pull/1059) | [193](https://github.com/rancher/longhorn-product-docs/pull/193) | |
+| [1059](https://github.com/longhorn/website/pull/1059) | [193](https://github.com/rancher/longhorn-product-docs/pull/193), [208](https://github.com/rancher/longhorn-product-docs/pull/208) | |
 | [1060](https://github.com/longhorn/website/pull/1060) | [194](https://github.com/rancher/longhorn-product-docs/pull/194) | |
-| [1061](https://github.com/longhorn/website/pull/1061) | N/A | No Need |
+| [1061](https://github.com/longhorn/website/pull/1061) | [208](https://github.com/rancher/longhorn-product-docs/pull/208) | |
 | [1062](https://github.com/longhorn/website/pull/1062) | [206](https://github.com/rancher/longhorn-product-docs/pull/206) | |
 | [1063](https://github.com/longhorn/website/pull/1063) | [196](https://github.com/rancher/longhorn-product-docs/pull/196) | |
 | [1064](https://github.com/longhorn/website/pull/1064) | [196](https://github.com/rancher/longhorn-product-docs/pull/196) | |
@@ -53,11 +53,11 @@ The following table contains information about content added to and excluded fro
 | [1078](https://github.com/longhorn/website/pull/1078) | N/A | Hugo version update |
 | [1079](https://github.com/longhorn/website/pull/1079) | To be | PR Open |
 | [1080](https://github.com/longhorn/website/pull/1080) | [199](https://github.com/rancher/longhorn-product-docs/pull/199) | |
-| [1081](https://github.com/longhorn/website/pull/1081) | [202](https://github.com/rancher/longhorn-product-docs/pull/202) | |
+| [1081](https://github.com/longhorn/website/pull/1081) | [202](https://github.com/rancher/longhorn-product-docs/pull/202), [208](https://github.com/rancher/longhorn-product-docs/pull/208) | |
 | [1082](https://github.com/longhorn/website/pull/1082) | [202](https://github.com/rancher/longhorn-product-docs/pull/202) | |
 | [1083](https://github.com/longhorn/website/pull/1083) | [202](https://github.com/rancher/longhorn-product-docs/pull/202) | |
 | [1084](https://github.com/longhorn/website/pull/1084) | [202](https://github.com/rancher/longhorn-product-docs/pull/202) | |
-| [1085](https://github.com/longhorn/website/pull/1085) | To be | |
+| [1085](https://github.com/longhorn/website/pull/1085) | [208](https://github.com/rancher/longhorn-product-docs/pull/208) | |
 | [1086](https://github.com/longhorn/website/pull/1086) | [203](https://github.com/rancher/longhorn-product-docs/pull/203) | |
 | [1087](https://github.com/longhorn/website/pull/1087) | [203](https://github.com/rancher/longhorn-product-docs/pull/203) | |
 | [1088](https://github.com/longhorn/website/pull/1088) | To be | PR Open |
