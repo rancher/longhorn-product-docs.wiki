@@ -3,13 +3,13 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1112](https://github.com/longhorn/website/pull/1112) | N/A | KB article |
-| [1111](https://github.com/longhorn/website/pull/1111) | | |
-| [1110](https://github.com/longhorn/website/pull/1110) | | |
-| [1109](https://github.com/longhorn/website/pull/1109) | | |
+| [1111](https://github.com/longhorn/website/pull/1111) | [213](https://github.com/rancher/longhorn-product-docs/pull/213) | |
+| [1110](https://github.com/longhorn/website/pull/1110) | [213](https://github.com/rancher/longhorn-product-docs/pull/213) | |
+| [1109](https://github.com/longhorn/website/pull/1109) | [213](https://github.com/rancher/longhorn-product-docs/pull/213) | |
 | [1108](https://github.com/longhorn/website/pull/1108) | [212](https://github.com/rancher/longhorn-product-docs/pull/212) | Already Covered |
 | [1107](https://github.com/longhorn/website/pull/1107) | [212](https://github.com/rancher/longhorn-product-docs/pull/212) | |
 | [1106](https://github.com/longhorn/website/pull/1106) |  N/A | UI Change |
-| [1105](https://github.com/longhorn/website/pull/1105) | |  |
+| [1105](https://github.com/longhorn/website/pull/1105) | [213](https://github.com/rancher/longhorn-product-docs/pull/213) | |
 | [1104](https://github.com/longhorn/website/pull/1104) | [210](https://github.com/rancher/longhorn-product-docs/pull/210) | |
 | [1103](https://github.com/longhorn/website/pull/1103) | | PR Open |
 | [1102](https://github.com/longhorn/website/pull/1102) | | PR Open |
