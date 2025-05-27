@@ -24,6 +24,14 @@ This page outlines the steps taken to prepare the documentation for new version 
 
 ### Pull Requests References
 
+#### `longhorn-product-docs`
+
 - [222](https://github.com/rancher/longhorn-product-docs/pull/222)
 - [181](https://github.com/rancher/longhorn-product-docs/pull/181)
 - [182](https://github.com/rancher/longhorn-product-docs/pull/182)
+
+#### `product-docs-playbook`
+
+- [137](https://github.com/rancher/product-docs-playbook/pull/137)
+- [108](https://github.com/rancher/product-docs-playbook/pull/108)
+- [94](https://github.com/rancher/product-docs-playbook/pull/94)
