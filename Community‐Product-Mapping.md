@@ -5,7 +5,7 @@ The following table contains information about content added to and excluded fro
 | [1125](https://github.com/longhorn/website/pull/1125) | | |
 | [1124](https://github.com/longhorn/website/pull/1124) | | |
 | [1123](https://github.com/longhorn/website/pull/1123) | | |
-| [1122](https://github.com/longhorn/website/pull/1122) | | |
+| [1122](https://github.com/longhorn/website/pull/1122) | N/A | v1.8.2 doc update |
 | [1121](https://github.com/longhorn/website/pull/1121) | [219](https://github.com/rancher/longhorn-product-docs/pull/219), [221](https://github.com/rancher/longhorn-product-docs/pull/221) | |
 | [1120](https://github.com/longhorn/website/pull/1120) | [219](https://github.com/rancher/longhorn-product-docs/pull/219), [221](https://github.com/rancher/longhorn-product-docs/pull/221) | |
 | [1119](https://github.com/longhorn/website/pull/1119) | [217](https://github.com/rancher/longhorn-product-docs/pull/217) | |
