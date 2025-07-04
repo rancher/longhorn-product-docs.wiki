@@ -4,12 +4,12 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1149](https://github.com/longhorn/website/pull/1149) | N/A | KB Article |
 | [1148](https://github.com/longhorn/website/pull/1148) | | PR Open |
-| [1147](https://github.com/longhorn/website/pull/1147) | | |
-| [1146](https://github.com/longhorn/website/pull/1146) | | |
+| [1147](https://github.com/longhorn/website/pull/1147) | [239](https://github.com/rancher/longhorn-product-docs/pull/239) | |
+| [1146](https://github.com/longhorn/website/pull/1146) | [239](https://github.com/rancher/longhorn-product-docs/pull/239) | |
 | [1145](https://github.com/longhorn/website/pull/1145) | N/A | KB Article |
 | [1144](https://github.com/longhorn/website/pull/1144) | N/A | KB Article |
-| [1143](https://github.com/longhorn/website/pull/1143) | | |
-| [1142](https://github.com/longhorn/website/pull/1142) | | |
+| [1143](https://github.com/longhorn/website/pull/1143) | [239](https://github.com/rancher/longhorn-product-docs/pull/239) | |
+| [1142](https://github.com/longhorn/website/pull/1142) | [239](https://github.com/rancher/longhorn-product-docs/pull/239) | |
 | [1141](https://github.com/longhorn/website/pull/1141) | [235](https://github.com/rancher/longhorn-product-docs/pull/235) | |
 | [1140](https://github.com/longhorn/website/pull/1140) | N/A | PR Closed |
 | [1139](https://github.com/longhorn/website/pull/1139) | N/A | KB Article |
@@ -21,7 +21,7 @@ The following table contains information about content added to and excluded fro
 | [1133](https://github.com/longhorn/website/pull/1133) | N/A | KB Article |
 | [1132](https://github.com/longhorn/website/pull/1132) | [226](https://github.com/rancher/longhorn-product-docs/pull/226) | |
 | [1131](https://github.com/longhorn/website/pull/1131) | N/A | UI update |
-| [1130](https://github.com/longhorn/website/pull/1130) | | |
+| [1130](https://github.com/longhorn/website/pull/1130) | [239](https://github.com/rancher/longhorn-product-docs/pull/239) | |
 | [1129](https://github.com/longhorn/website/pull/1129) | N/A | Blog Update |
 | [1128](https://github.com/longhorn/website/pull/1128) | N/A | UI update |
 | [1127](https://github.com/longhorn/website/pull/1127) | [227](https://github.com/rancher/longhorn-product-docs/pull/227) | |
