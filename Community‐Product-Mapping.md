@@ -22,7 +22,7 @@ The following table contains information about content added to and excluded fro
 | [1133](https://github.com/longhorn/website/pull/1133) | N/A | KB Article |
 | [1132](https://github.com/longhorn/website/pull/1132) | [226](https://github.com/rancher/longhorn-product-docs/pull/226) | |
 | [1131](https://github.com/longhorn/website/pull/1131) | N/A | UI update |
-| [1130](https://github.com/longhorn/website/pull/1130) | | PR Open |
+| [1130](https://github.com/longhorn/website/pull/1130) | | |
 | [1129](https://github.com/longhorn/website/pull/1129) | N/A | Blog Update |
 | [1128](https://github.com/longhorn/website/pull/1128) | N/A | UI update |
 | [1127](https://github.com/longhorn/website/pull/1127) | [227](https://github.com/rancher/longhorn-product-docs/pull/227) | |
