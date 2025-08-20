@@ -7,7 +7,7 @@ The following table contains information about content added to and excluded fro
 | [1176](https://github.com/longhorn/website/pull/1176) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
 | [1175](https://github.com/longhorn/website/pull/1175) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
 | [1174](https://github.com/longhorn/website/pull/1174) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
-| [1173](https://github.com/longhorn/website/pull/1173) | | PR Open |
+| [1173](https://github.com/longhorn/website/pull/1173) | | |
 | [1172](https://github.com/longhorn/website/pull/1172) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
 | [1171](https://github.com/longhorn/website/pull/1171) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
 | [1170](https://github.com/longhorn/website/pull/1170) | N/A | v1.6.x moved to archived docs |
