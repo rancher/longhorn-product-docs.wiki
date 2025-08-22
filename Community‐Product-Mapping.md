@@ -20,15 +20,15 @@ The following table contains information about content added to and excluded fro
 | [1163](https://github.com/longhorn/website/pull/1163) | [259](https://github.com/rancher/longhorn-product-docs/pull/259), [260](https://github.com/rancher/longhorn-product-docs/pull/260) | 1.9.1 release |
 | [1162](https://github.com/longhorn/website/pull/1162) | N/A | KB Article |
 | [1161](https://github.com/longhorn/website/pull/1161) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
-| [1160](https://github.com/longhorn/website/pull/1160) | | [247](https://github.com/rancher/longhorn-product-docs/pull/247) |
-| [1159](https://github.com/longhorn/website/pull/1159) | | [247](https://github.com/rancher/longhorn-product-docs/pull/247) |
-| [1158](https://github.com/longhorn/website/pull/1158) | | [246](https://github.com/rancher/longhorn-product-docs/pull/246) |
+| [1160](https://github.com/longhorn/website/pull/1160) | [247](https://github.com/rancher/longhorn-product-docs/pull/247) | |
+| [1159](https://github.com/longhorn/website/pull/1159) | [247](https://github.com/rancher/longhorn-product-docs/pull/247) | |
+| [1158](https://github.com/longhorn/website/pull/1158) | [246](https://github.com/rancher/longhorn-product-docs/pull/246) | |
 | [1157](https://github.com/longhorn/website/pull/1157) | | |
 | [1156](https://github.com/longhorn/website/pull/1156) | | PR Open |
-| [1155](https://github.com/longhorn/website/pull/1155) | | [247](https://github.com/rancher/longhorn-product-docs/pull/247) |
-| [1154](https://github.com/longhorn/website/pull/1154) | | [247](https://github.com/rancher/longhorn-product-docs/pull/247) |
+| [1155](https://github.com/longhorn/website/pull/1155) | [247](https://github.com/rancher/longhorn-product-docs/pull/247) | |
+| [1154](https://github.com/longhorn/website/pull/1154) | [247](https://github.com/rancher/longhorn-product-docs/pull/247) | |
 | [1153](https://github.com/longhorn/website/pull/1153) | N/A | File Name Change |
-| [1152](https://github.com/longhorn/website/pull/1152) | | [247](https://github.com/rancher/longhorn-product-docs/pull/247) |
+| [1152](https://github.com/longhorn/website/pull/1152) | [247](https://github.com/rancher/longhorn-product-docs/pull/247) | |
 | [1151](https://github.com/longhorn/website/pull/1151) | N/A | File Name Change |
 | [1150](https://github.com/longhorn/website/pull/1150) | N/A | PR Closed |
 | [1149](https://github.com/longhorn/website/pull/1149) | N/A | KB Article |
