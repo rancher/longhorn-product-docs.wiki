@@ -3,10 +3,10 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1187](https://github.com/longhorn/website/pull/1187) | N/A | KB Article |
-| [1186](https://github.com/longhorn/website/pull/1186) | | |
-| [1185](https://github.com/longhorn/website/pull/1185) | | |
+| [1186](https://github.com/longhorn/website/pull/1186) | | [272](https://github.com/rancher/longhorn-product-docs/pull/272)|
+| [1185](https://github.com/longhorn/website/pull/1185) | | [272](https://github.com/rancher/longhorn-product-docs/pull/272) |
 | [1184](https://github.com/longhorn/website/pull/1184) | N/A | Added Google Analytics |
-| [1183](https://github.com/longhorn/website/pull/1183) | | |
+| [1183](https://github.com/longhorn/website/pull/1183) | | [272](https://github.com/rancher/longhorn-product-docs/pull/272) |
 | [1182](https://github.com/longhorn/website/pull/1182) | [271](https://github.com/rancher/longhorn-product-docs/pull/271) | |
 | [1181](https://github.com/longhorn/website/pull/1181) | [271](https://github.com/rancher/longhorn-product-docs/pull/271) | |
 | [1180](https://github.com/longhorn/website/pull/1180) | | Draft PR |
