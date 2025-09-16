@@ -36,7 +36,7 @@ The following table contains information about content added to and excluded fro
 | [1169](https://github.com/longhorn/website/pull/1169) | [265](https://github.com/rancher/longhorn-product-docs/pull/265) | |
 | [1168](https://github.com/longhorn/website/pull/1168) | [265](https://github.com/rancher/longhorn-product-docs/pull/265) | |
 | [1167](https://github.com/longhorn/website/pull/1167) | [259](https://github.com/rancher/longhorn-product-docs/pull/259), [260](https://github.com/rancher/longhorn-product-docs/pull/260) | |
-| [1166](https://github.com/longhorn/website/pull/1166) | N/A | KB Article |
+| [1166](https://github.com/longhorn/website/pull/1166) | | |
 | [1165](https://github.com/longhorn/website/pull/1165) | [259](https://github.com/rancher/longhorn-product-docs/pull/259), [260](https://github.com/rancher/longhorn-product-docs/pull/260) | |
 | [1164](https://github.com/longhorn/website/pull/1164) | [271](https://github.com/rancher/longhorn-product-docs/pull/271) | |
 | [1163](https://github.com/longhorn/website/pull/1163) | [259](https://github.com/rancher/longhorn-product-docs/pull/259), [260](https://github.com/rancher/longhorn-product-docs/pull/260) | `1.9.1` release |
