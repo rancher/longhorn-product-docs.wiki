@@ -12,7 +12,7 @@ The following table contains information about content added to and excluded fro
 | [1193](https://github.com/longhorn/website/pull/1193) | | |
 | [1192](https://github.com/longhorn/website/pull/1192) | | |
 | [1191](https://github.com/longhorn/website/pull/1191) | [274](https://github.com/rancher/longhorn-product-docs/pull/274) | |
-| [1190](https://github.com/longhorn/website/pull/1190) | | |
+| [1190](https://github.com/longhorn/website/pull/1190) | To be | 1.9.2 update |
 | [1189](https://github.com/longhorn/website/pull/1189) | [274](https://github.com/rancher/longhorn-product-docs/pull/274) | |
 | [1188](https://github.com/longhorn/website/pull/1188) | [275](https://github.com/rancher/longhorn-product-docs/pull/275) | v1.7.x EOL |
 | [1187](https://github.com/longhorn/website/pull/1187) | N/A | KB Article |
