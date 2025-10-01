@@ -1,0 +1,19 @@
+The following table contains information about SUSE Storage (Longhorn) release date, deprecation date, and target.
+
+| Version | Release Date | Target | Under Development |
+| --- | --- | --- | ---  |
+| `v1.11.0` |            | Community + Customer | Yes |
+| `v1.10.1` |            | Community + Customer | Yes |
+| `v1.10.0` | 25/09/2025 | Community            |     |
+| `v1.9.3`  |            | Community + Customer | Yes |
+| `v1.9.2`  | 24/09/2025 | Community + Customer |     |
+| `v1.9.1`  | 23/07/2025 | Community + Customer |     |
+| `v1.9.0`  | 27/05/2025 | Customer             |     |
+| `v1.8.3`  |            | Community + Customer | Yes |
+| `v1.8.2`  | 09/06/2025 | Community + Customer |     |
+| `v1.8.1`  | 05/03/2025 | Community + Customer |     |
+| `v1.8.0`  | 22/01/2025 | Community + Customer |     |
+
+| Version  | Deprecation Date | 
+| --- | --- |
+| `v1.7.x` | 04/09/2025 |
