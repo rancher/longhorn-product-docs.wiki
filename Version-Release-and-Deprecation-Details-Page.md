@@ -16,4 +16,6 @@ The following table contains information about SUSE Storage (Longhorn) release d
 
 | Version  | Deprecation Date | 
 | --- | --- |
+
+[Support Matrix](https://www.suse.com/suse-longhorn/support-matrix/all-supported-versions/longhorn-v1-9-x/)
 | `v1.7.x` | 04/09/2025 |
