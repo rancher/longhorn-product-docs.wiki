@@ -2,14 +2,14 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1215](https://github.com/longhorn/website/pull/1215) | | |
-| [1214](https://github.com/longhorn/website/pull/1214) | | |
-| [1213](https://github.com/longhorn/website/pull/1213) | | |
+| [1215](https://github.com/longhorn/website/pull/1215) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
+| [1214](https://github.com/longhorn/website/pull/1214) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
+| [1213](https://github.com/longhorn/website/pull/1213) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1212](https://github.com/longhorn/website/pull/1212) | | Draft Open |
-| [1211](https://github.com/longhorn/website/pull/1211) | | |
+| [1211](https://github.com/longhorn/website/pull/1211) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1210](https://github.com/longhorn/website/pull/1210) | | Draft Open |
 | [1209](https://github.com/longhorn/website/pull/1209) | | PR Open |
-| [1208](https://github.com/longhorn/website/pull/1208) | | `1.11.0` creation |
+| [1208](https://github.com/longhorn/website/pull/1208) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | `1.11.0` creation |
 | [1207](https://github.com/longhorn/website/pull/1207) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
 | [1206](https://github.com/longhorn/website/pull/1206) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
 | [1205](https://github.com/longhorn/website/pull/1205) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
