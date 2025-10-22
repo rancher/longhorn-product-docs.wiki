@@ -4,18 +4,18 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1225](https://github.com/longhorn/website/pull/1225) | N/A | KB Article |
 | [1224](https://github.com/longhorn/website/pull/1224) | | Draft Open |
-| [1223](https://github.com/longhorn/website/pull/1223) | | |
+| [1223](https://github.com/longhorn/website/pull/1223) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1222](https://github.com/longhorn/website/pull/1222) | | PR Open |
-| [1221](https://github.com/longhorn/website/pull/1221) | | |
-| [1220](https://github.com/longhorn/website/pull/1220) | | |
+| [1221](https://github.com/longhorn/website/pull/1221) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
+| [1220](https://github.com/longhorn/website/pull/1220) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1219](https://github.com/longhorn/website/pull/1219) | | PR Open |
-| [1218](https://github.com/longhorn/website/pull/1218) | | |
+| [1218](https://github.com/longhorn/website/pull/1218) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1217](https://github.com/longhorn/website/pull/1217) | | PR Open |
-| [1216](https://github.com/longhorn/website/pull/1216) | | |
+| [1216](https://github.com/longhorn/website/pull/1216) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1215](https://github.com/longhorn/website/pull/1215) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1214](https://github.com/longhorn/website/pull/1214) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1213](https://github.com/longhorn/website/pull/1213) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
-| [1212](https://github.com/longhorn/website/pull/1212) | [](), To be | Contains v`1.10.1` changes |
+| [1212](https://github.com/longhorn/website/pull/1212) | [295](https://github.com/rancher/longhorn-product-docs/pull/295), To be | Contains v`1.10.1` changes |
 | [1211](https://github.com/longhorn/website/pull/1211) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1210](https://github.com/longhorn/website/pull/1210) | | Draft Open |
 | [1209](https://github.com/longhorn/website/pull/1209) | | PR Open |
