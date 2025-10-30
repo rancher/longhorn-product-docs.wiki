@@ -5,7 +5,7 @@ The following table contains information about content added to and excluded fro
 | [1227](https://github.com/longhorn/website/pull/1227) | | PR Open |
 | [1226](https://github.com/longhorn/website/pull/1226) | | |
 | [1225](https://github.com/longhorn/website/pull/1225) | N/A | KB Article |
-| [1224](https://github.com/longhorn/website/pull/1224) | | Draft Open |
+| [1224](https://github.com/longhorn/website/pull/1224) | | Draft PR Open |
 | [1223](https://github.com/longhorn/website/pull/1223) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1222](https://github.com/longhorn/website/pull/1222) | | PR Open |
 | [1221](https://github.com/longhorn/website/pull/1221) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
