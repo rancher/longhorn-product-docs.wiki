@@ -6,7 +6,7 @@ The following table contains information about content added to and excluded fro
 | [1230](https://github.com/longhorn/website/pull/1230) | N/A | KB Article |
 | [1229](https://github.com/longhorn/website/pull/1229) | | |
 | [1228](https://github.com/longhorn/website/pull/1228) | | |
-| [1227](https://github.com/longhorn/website/pull/1227) | | |
+| [1227](https://github.com/longhorn/website/pull/1227) | , Some part-to be | `v1.10.1` |
 | [1226](https://github.com/longhorn/website/pull/1226) | | |
 | [1225](https://github.com/longhorn/website/pull/1225) | N/A | KB Article |
 | [1224](https://github.com/longhorn/website/pull/1224) | | Draft PR Open |
