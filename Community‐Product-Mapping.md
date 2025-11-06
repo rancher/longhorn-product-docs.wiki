@@ -4,17 +4,17 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1231](https://github.com/longhorn/website/pull/1231) | N/A | UI Change |
 | [1230](https://github.com/longhorn/website/pull/1230) | N/A | KB Article |
-| [1229](https://github.com/longhorn/website/pull/1229) | | |
-| [1228](https://github.com/longhorn/website/pull/1228) | | |
-| [1227](https://github.com/longhorn/website/pull/1227) | , Some part-to be | `v1.10.1` |
-| [1226](https://github.com/longhorn/website/pull/1226) | | |
+| [1229](https://github.com/longhorn/website/pull/1229) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
+| [1228](https://github.com/longhorn/website/pull/1228) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
+| [1227](https://github.com/longhorn/website/pull/1227) | [300](https://github.com/rancher/longhorn-product-docs/pull/300), Some part-to be | `v1.10.1` |
+| [1226](https://github.com/longhorn/website/pull/1226) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
 | [1225](https://github.com/longhorn/website/pull/1225) | N/A | KB Article |
 | [1224](https://github.com/longhorn/website/pull/1224) | | Draft PR Open |
 | [1223](https://github.com/longhorn/website/pull/1223) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1222](https://github.com/longhorn/website/pull/1222) | | PR Open |
 | [1221](https://github.com/longhorn/website/pull/1221) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1220](https://github.com/longhorn/website/pull/1220) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
-| [1219](https://github.com/longhorn/website/pull/1219) | | |
+| [1219](https://github.com/longhorn/website/pull/1219) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
 | [1218](https://github.com/longhorn/website/pull/1218) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1217](https://github.com/longhorn/website/pull/1217) | | PR Open |
 | [1216](https://github.com/longhorn/website/pull/1216) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
