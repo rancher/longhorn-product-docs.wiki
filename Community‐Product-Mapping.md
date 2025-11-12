@@ -2,6 +2,8 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
+| [1239](https://github.com/longhorn/website/pull/1239) | | PR Open |
+| [1238](https://github.com/longhorn/website/pull/1238) | | `1.10.1` release |
 | [1237](https://github.com/longhorn/website/pull/1237) | | |
 | [1236](https://github.com/longhorn/website/pull/1236) | | |
 | [1235](https://github.com/longhorn/website/pull/1235) | | |
