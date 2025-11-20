@@ -4,18 +4,18 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1247](https://github.com/longhorn/website/pull/1247) | N/A | KB Article |
 | [1246](https://github.com/longhorn/website/pull/1246) | | PR Open |
-| [1245](https://github.com/longhorn/website/pull/1245) | | |
-| [1244](https://github.com/longhorn/website/pull/1244) | | |
-| [1243](https://github.com/longhorn/website/pull/1243) | | |
-| [1242](https://github.com/longhorn/website/pull/1242) | | |
+| [1245](https://github.com/longhorn/website/pull/1245) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
+| [1244](https://github.com/longhorn/website/pull/1244) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
+| [1243](https://github.com/longhorn/website/pull/1243) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
+| [1242](https://github.com/longhorn/website/pull/1242) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
 | [1241](https://github.com/longhorn/website/pull/1241) | N/A | Release blog |
 | [1240](https://github.com/longhorn/website/pull/1240) | N/A | UI Change |
-| [1239](https://github.com/longhorn/website/pull/1239) | [305](https://github.com/rancher/longhorn-product-docs/pull/305) | Has `1.10.2` updates as well (added) |
+| [1239](https://github.com/longhorn/website/pull/1239) | [305](https://github.com/rancher/longhorn-product-docs/pull/305), [311](https://github.com/rancher/longhorn-product-docs/pull/311) | Has `1.10.2` updates as well (added) |
 | [1238](https://github.com/longhorn/website/pull/1238) | [305](https://github.com/rancher/longhorn-product-docs/pull/305) | `1.10.1` release |
 | [1237](https://github.com/longhorn/website/pull/1237) | [304](https://github.com/rancher/longhorn-product-docs/pull/304), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1236](https://github.com/longhorn/website/pull/1236) | [304](https://github.com/rancher/longhorn-product-docs/pull/304), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1235](https://github.com/longhorn/website/pull/1235) | [304](https://github.com/rancher/longhorn-product-docs/pull/304), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
-| [1234](https://github.com/longhorn/website/pull/1234) | | |
+| [1234](https://github.com/longhorn/website/pull/1234) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
 | [1233](https://github.com/longhorn/website/pull/1233) | | PR Open |
 | [1232](https://github.com/longhorn/website/pull/1232) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
 | [1231](https://github.com/longhorn/website/pull/1231) | N/A | UI Change |
@@ -25,7 +25,7 @@ The following table contains information about content added to and excluded fro
 | [1227](https://github.com/longhorn/website/pull/1227) | [300](https://github.com/rancher/longhorn-product-docs/pull/300), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1226](https://github.com/longhorn/website/pull/1226) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
 | [1225](https://github.com/longhorn/website/pull/1225) | N/A | KB Article |
-| [1224](https://github.com/longhorn/website/pull/1224) | | |
+| [1224](https://github.com/longhorn/website/pull/1224) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
 | [1223](https://github.com/longhorn/website/pull/1223) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
 | [1222](https://github.com/longhorn/website/pull/1222) | | PR Open |
 | [1221](https://github.com/longhorn/website/pull/1221) | [295](https://github.com/rancher/longhorn-product-docs/pull/295) | |
@@ -39,7 +39,7 @@ The following table contains information about content added to and excluded fro
 | [1212](https://github.com/longhorn/website/pull/1212) | [295](https://github.com/rancher/longhorn-product-docs/pull/295), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1211](https://github.com/longhorn/website/pull/1211) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1210](https://github.com/longhorn/website/pull/1210) | | Draft Open |
-| [1209](https://github.com/longhorn/website/pull/1209) | | |
+| [1209](https://github.com/longhorn/website/pull/1209) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
 | [1208](https://github.com/longhorn/website/pull/1208) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | `1.11.0` creation |
 | [1207](https://github.com/longhorn/website/pull/1207) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
 | [1206](https://github.com/longhorn/website/pull/1206) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
