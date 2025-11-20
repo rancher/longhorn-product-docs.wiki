@@ -4,7 +4,7 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1247](https://github.com/longhorn/website/pull/1247) | | |
 | [1246](https://github.com/longhorn/website/pull/1246) | | PR Open |
-| [1245](https://github.com/longhorn/website/pull/1245) | | PR Open |
+| [1245](https://github.com/longhorn/website/pull/1245) | | |
 | [1244](https://github.com/longhorn/website/pull/1244) | | |
 | [1243](https://github.com/longhorn/website/pull/1243) | | |
 | [1242](https://github.com/longhorn/website/pull/1242) | | |
