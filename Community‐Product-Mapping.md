@@ -39,7 +39,7 @@ The following table contains information about content added to and excluded fro
 | [1212](https://github.com/longhorn/website/pull/1212) | [295](https://github.com/rancher/longhorn-product-docs/pull/295), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1211](https://github.com/longhorn/website/pull/1211) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | |
 | [1210](https://github.com/longhorn/website/pull/1210) | | Draft Open |
-| [1209](https://github.com/longhorn/website/pull/1209) | | PR Open |
+| [1209](https://github.com/longhorn/website/pull/1209) | | |
 | [1208](https://github.com/longhorn/website/pull/1208) | [287](https://github.com/rancher/longhorn-product-docs/pull/287) | `1.11.0` creation |
 | [1207](https://github.com/longhorn/website/pull/1207) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
 | [1206](https://github.com/longhorn/website/pull/1206) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
