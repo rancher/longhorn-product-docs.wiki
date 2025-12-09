@@ -174,7 +174,7 @@ The following table contains information about content added to and excluded fro
 | [1091](https://github.com/longhorn/website/pull/1091) | N/A | PR Closed |
 | [1090](https://github.com/longhorn/website/pull/1090) | N/A | PR Closed |
 | [1089](https://github.com/longhorn/website/pull/1089) | [204](https://github.com/rancher/longhorn-product-docs/pull/204) | |
-| [1088](https://github.com/longhorn/website/pull/1088) | | PR Open |
+| [1088](https://github.com/longhorn/website/pull/1088) | N/A | PR Closed |
 | [1087](https://github.com/longhorn/website/pull/1087) | [203](https://github.com/rancher/longhorn-product-docs/pull/203) | |
 | [1086](https://github.com/longhorn/website/pull/1086) | [203](https://github.com/rancher/longhorn-product-docs/pull/203) | |
 | [1085](https://github.com/longhorn/website/pull/1085) | [208](https://github.com/rancher/longhorn-product-docs/pull/208) | |
