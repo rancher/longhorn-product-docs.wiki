@@ -18,7 +18,7 @@ The following table contains information about content added to and excluded fro
 | [1263](https://github.com/longhorn/website/pull/1263) | [318](https://github.com/rancher/longhorn-product-docs/pull/318) | |
 | [1262](https://github.com/longhorn/website/pull/1262) | N/A | KB Article |
 | [1261](https://github.com/longhorn/website/pull/1261) | [318](https://github.com/rancher/longhorn-product-docs/pull/318) | |
-| [1260](https://github.com/longhorn/website/pull/1260) | | Need to add as Glossary |
+| [1260](https://github.com/longhorn/website/pull/1260) | [326](https://github.com/rancher/longhorn-product-docs/pull/326) | |
 | [1259](https://github.com/longhorn/website/pull/1259) | [323](https://github.com/rancher/longhorn-product-docs/pull/323) | |
 | [1258](https://github.com/longhorn/website/pull/1258) | [316](https://github.com/rancher/longhorn-product-docs/pull/316) | |
 | [1257](https://github.com/longhorn/website/pull/1257) | [314](https://github.com/rancher/longhorn-product-docs/pull/314) | |
