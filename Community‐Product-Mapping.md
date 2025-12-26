@@ -10,7 +10,7 @@ The following table contains information about content added to and excluded fro
 | [1271](https://github.com/longhorn/website/pull/1271) | [323](https://github.com/rancher/longhorn-product-docs/pull/323) | |
 | [1270](https://github.com/longhorn/website/pull/1270) | [323](https://github.com/rancher/longhorn-product-docs/pull/323) | |
 | [1269](https://github.com/longhorn/website/pull/1269) | [323](https://github.com/rancher/longhorn-product-docs/pull/323) | |
-| [1268](https://github.com/longhorn/website/pull/1268) | | PR Open |
+| [1268](https://github.com/longhorn/website/pull/1268) | | To be |
 | [1267](https://github.com/longhorn/website/pull/1267) | | PR Open |
 | [1266](https://github.com/longhorn/website/pull/1266) | | PR Open |
 | [1265](https://github.com/longhorn/website/pull/1265) | [323](https://github.com/rancher/longhorn-product-docs/pull/323) | |
