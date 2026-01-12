@@ -2,17 +2,17 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1285](https://github.com/longhorn/website/pull/1285) | | To be |
-| [1284](https://github.com/longhorn/website/pull/1284) | | To be |
-| [1283](https://github.com/longhorn/website/pull/1283) | | To be |
-| [1282](https://github.com/longhorn/website/pull/1282) | | To be |
+| [1285](https://github.com/longhorn/website/pull/1285) | [330](https://github.com/rancher/longhorn-product-docs/pull/330) | |
+| [1284](https://github.com/longhorn/website/pull/1284) | [330](https://github.com/rancher/longhorn-product-docs/pull/330) | |
+| [1283](https://github.com/longhorn/website/pull/1283) | [330](https://github.com/rancher/longhorn-product-docs/pull/330) | |
+| [1282](https://github.com/longhorn/website/pull/1282) | [330](https://github.com/rancher/longhorn-product-docs/pull/330) | |
 | [1281](https://github.com/longhorn/website/pull/1281) | N/A | KB Article |
 | [1280](https://github.com/longhorn/website/pull/1280) | [328](https://github.com/rancher/longhorn-product-docs/pull/328) | |
 | [1279](https://github.com/longhorn/website/pull/1279) | [328](https://github.com/rancher/longhorn-product-docs/pull/328) | |
 | [1278](https://github.com/longhorn/website/pull/1278) | | PR Open |
 | [1277](https://github.com/longhorn/website/pull/1277) | [328](https://github.com/rancher/longhorn-product-docs/pull/328) | |
 | [1276](https://github.com/longhorn/website/pull/1276) | N/A | Blog Article |
-| [1275](https://github.com/longhorn/website/pull/1275) | | To be |
+| [1275](https://github.com/longhorn/website/pull/1275) | [330](https://github.com/rancher/longhorn-product-docs/pull/330) | |
 | [1274](https://github.com/longhorn/website/pull/1274) | [324](https://github.com/rancher/longhorn-product-docs/pull/324) | |
 | [1273](https://github.com/longhorn/website/pull/1273) | [328](https://github.com/rancher/longhorn-product-docs/pull/328) | |
 | [1272](https://github.com/longhorn/website/pull/1272) | [323](https://github.com/rancher/longhorn-product-docs/pull/323) | |
@@ -54,7 +54,7 @@ The following table contains information about content added to and excluded fro
 | [1236](https://github.com/longhorn/website/pull/1236) | [304](https://github.com/rancher/longhorn-product-docs/pull/304), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1235](https://github.com/longhorn/website/pull/1235) | [304](https://github.com/rancher/longhorn-product-docs/pull/304), [306](https://github.com/rancher/longhorn-product-docs/pull/306) | |
 | [1234](https://github.com/longhorn/website/pull/1234) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
-| [1233](https://github.com/longhorn/website/pull/1233) | | To be |
+| [1233](https://github.com/longhorn/website/pull/1233) | [330](https://github.com/rancher/longhorn-product-docs/pull/330) | |
 | [1232](https://github.com/longhorn/website/pull/1232) | [300](https://github.com/rancher/longhorn-product-docs/pull/300) | |
 | [1231](https://github.com/longhorn/website/pull/1231) | N/A | UI Change |
 | [1230](https://github.com/longhorn/website/pull/1230) | N/A | KB Article |
