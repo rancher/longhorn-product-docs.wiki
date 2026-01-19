@@ -2,6 +2,8 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
+| [1290](https://github.com/longhorn/website/pull/1290) | N/A | Github Agent |
+| [1289](https://github.com/longhorn/website/pull/1289) | | PR Open |
 | [1288](https://github.com/longhorn/website/pull/1288) | | To be |
 | [1287](https://github.com/longhorn/website/pull/1287) | | To be |
 | [1286](https://github.com/longhorn/website/pull/1286) | N/A | Copyright year update |
