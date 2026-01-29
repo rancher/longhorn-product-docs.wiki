@@ -5,7 +5,7 @@ The following table contains information about content added to and excluded fro
 | [1305](https://github.com/longhorn/website/pull/1305) | | To be |
 | [1304](https://github.com/longhorn/website/pull/1304) | | To be |
 | [1303](https://github.com/longhorn/website/pull/1303) | N/A | KB Article |
-| [1302](https://github.com/longhorn/website/pull/1302) | | To be (has `1.10.2` release contents |
+| [1302](https://github.com/longhorn/website/pull/1302) | [341](https://github.com/rancher/longhorn-product-docs/pull/341) | |
 | [1301](https://github.com/longhorn/website/pull/1301) | N/A | Blog Article |
 | [1300](https://github.com/longhorn/website/pull/1300) | N/A | `1.10.2` release |
 | [1299](https://github.com/longhorn/website/pull/1299) | N/A | Blog Article |
