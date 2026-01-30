@@ -3,7 +3,7 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1308](https://github.com/longhorn/website/pull/1308) | N/A | Blog Article |
-| [1307](https://github.com/longhorn/website/pull/1307) | | `1.11.0` release |
+| [1307](https://github.com/longhorn/website/pull/1307) | Replicate during `1.11.1`| `1.11.0` release |
 | [1306](https://github.com/longhorn/website/pull/1306) | [343](https://github.com/rancher/longhorn-product-docs/pull/343) | |
 | [1305](https://github.com/longhorn/website/pull/1305) | [343](https://github.com/rancher/longhorn-product-docs/pull/343) | |
 | [1304](https://github.com/longhorn/website/pull/1304) | [343](https://github.com/rancher/longhorn-product-docs/pull/343) | |
