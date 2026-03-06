@@ -7,7 +7,7 @@ The following table contains information about content added to and excluded fro
 | [1319](https://github.com/longhorn/website/pull/1319) | PR Open | |
 | [1318](https://github.com/longhorn/website/pull/1318) | PR Open | |
 | [1317](https://github.com/longhorn/website/pull/1317) | To be | |
-| [1316](https://github.com/longhorn/website/pull/1316) | To be | |
+| [1316](https://github.com/longhorn/website/pull/1316) | To be | `v1.12.0` changes |
 | [1315](https://github.com/longhorn/website/pull/1315) | PR Open | |
 | [1314](https://github.com/longhorn/website/pull/1314) | PR Open | |
 | [1313](https://github.com/longhorn/website/pull/1313) | [355](https://github.com/rancher/longhorn-product-docs/pull/355) | |
