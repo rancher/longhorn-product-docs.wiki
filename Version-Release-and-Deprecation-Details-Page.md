@@ -50,3 +50,4 @@ The following table contains information about SUSE Storage (Longhorn) release d
 | `v1.7.x` | 04/09/2025 |
 
 [Support Matrix](https://www.suse.com/suse-longhorn/support-matrix/all-supported-versions/longhorn-v1-9-x/)
+[Product Lifecycle](https://www.suse.com/lifecycle#suse-storage)
