@@ -2,22 +2,22 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1325](https://github.com/longhorn/website/pull/1325) | PR Open | |
-| [1324](https://github.com/longhorn/website/pull/1324) | PR Open | `ingress-nginx` changes |
+| [1325](https://github.com/longhorn/website/pull/1325) | | PR Open |
+| [1324](https://github.com/longhorn/website/pull/1324) | `ingress-nginx` changes | PR Open|
 | [1323](https://github.com/longhorn/website/pull/1323) | N/A | Fix build log error |
 | [1322](https://github.com/longhorn/website/pull/1322) | [360](https://github.com/rancher/longhorn-product-docs/pull/360) | `1.8.x` EOL |
 | [1321](https://github.com/longhorn/website/pull/1321) | To be | `v1.11.1` changes |
 | [1320](https://github.com/longhorn/website/pull/1320) | To be | `v1.11.1` changes |
 | [1319](https://github.com/longhorn/website/pull/1319) | To be | |
-| [1318](https://github.com/longhorn/website/pull/1318) | PR Open | |
+| [1318](https://github.com/longhorn/website/pull/1318) | | PR Open|
 | [1317](https://github.com/longhorn/website/pull/1317) | [357](https://github.com/rancher/longhorn-product-docs/pull/357) | |
 | [1316](https://github.com/longhorn/website/pull/1316) | To be | `v1.12.0` changes |
-| [1315](https://github.com/longhorn/website/pull/1315) | PR Open | |
-| [1314](https://github.com/longhorn/website/pull/1314) | PR Open | |
+| [1315](https://github.com/longhorn/website/pull/1315) | | PR Open |
+| [1314](https://github.com/longhorn/website/pull/1314) | | PR Open |
 | [1313](https://github.com/longhorn/website/pull/1313) | [355](https://github.com/rancher/longhorn-product-docs/pull/355) | |
 | [1312](https://github.com/longhorn/website/pull/1312) | N/A | KB Article |
 | [1311](https://github.com/longhorn/website/pull/1311) | N/A | KB Article |
-| [1310](https://github.com/longhorn/website/pull/1310) | N/A | PR Open |
+| [1310](https://github.com/longhorn/website/pull/1310) | To be | |
 | [1309](https://github.com/longhorn/website/pull/1309) | [357](https://github.com/rancher/longhorn-product-docs/pull/357) | |
 | [1308](https://github.com/longhorn/website/pull/1308) | N/A | Blog Article |
 | [1307](https://github.com/longhorn/website/pull/1307) | To be - during `1.11.1`| `1.11.0` release |
