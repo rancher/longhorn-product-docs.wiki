@@ -2,7 +2,7 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1325](https://github.com/longhorn/website/pull/1325) | To be | |
+| [1325](https://github.com/longhorn/website/pull/1325) | To be | `v1.11.1` release |
 | [1324](https://github.com/longhorn/website/pull/1324) | `ingress-nginx` changes | PR Open|
 | [1323](https://github.com/longhorn/website/pull/1323) | N/A | Fix build log error |
 | [1322](https://github.com/longhorn/website/pull/1322) | [360](https://github.com/rancher/longhorn-product-docs/pull/360) | `1.8.x` EOL |
@@ -156,7 +156,7 @@ The following table contains information about content added to and excluded fro
 | [1173](https://github.com/longhorn/website/pull/1173) | [267](https://github.com/rancher/longhorn-product-docs/pull/267), [268](https://github.com/rancher/longhorn-product-docs/pull/268) | |
 | [1172](https://github.com/longhorn/website/pull/1172) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
 | [1171](https://github.com/longhorn/website/pull/1171) | [266](https://github.com/rancher/longhorn-product-docs/pull/266) | |
-| [1170](https://github.com/longhorn/website/pull/1170) | N/A | `1.6.x` moved to archived docs |
+| [1170](https://github.com/longhorn/website/pull/1170) | N/A | `1.6.x` EOL |
 | [1169](https://github.com/longhorn/website/pull/1169) | [265](https://github.com/rancher/longhorn-product-docs/pull/265) | |
 | [1168](https://github.com/longhorn/website/pull/1168) | [265](https://github.com/rancher/longhorn-product-docs/pull/265) | |
 | [1167](https://github.com/longhorn/website/pull/1167) | [259](https://github.com/rancher/longhorn-product-docs/pull/259), [260](https://github.com/rancher/longhorn-product-docs/pull/260) | |
