@@ -134,7 +134,7 @@ The following table contains information about content added to and excluded fro
 | [1195](https://github.com/longhorn/website/pull/1195) | [276](https://github.com/rancher/longhorn-product-docs/pull/276) | |
 | [1194](https://github.com/longhorn/website/pull/1194) | N/A | Blog Article |
 | [1193](https://github.com/longhorn/website/pull/1193) | [276](https://github.com/rancher/longhorn-product-docs/pull/276) | |
-| [1192](https://github.com/longhorn/website/pull/1192) | [276](https://github.com/rancher/longhorn-product-docs/pull/276), [280](https://github.com/rancher/longhorn-product-docs/pull/280), Some part-to be | `1.8.3` |
+| [1192](https://github.com/longhorn/website/pull/1192) | [276](https://github.com/rancher/longhorn-product-docs/pull/276), [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
 | [1191](https://github.com/longhorn/website/pull/1191) | [274](https://github.com/rancher/longhorn-product-docs/pull/274) | |
 | [1190](https://github.com/longhorn/website/pull/1190) | [280](https://github.com/rancher/longhorn-product-docs/pull/280) | |
 | [1189](https://github.com/longhorn/website/pull/1189) | [274](https://github.com/rancher/longhorn-product-docs/pull/274) | |
