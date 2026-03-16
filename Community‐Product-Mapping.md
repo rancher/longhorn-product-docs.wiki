@@ -7,7 +7,7 @@ The following table contains information about content added to and excluded fro
 | [1323](https://github.com/longhorn/website/pull/1323) | N/A | Fix build log error |
 | [1322](https://github.com/longhorn/website/pull/1322) | [360](https://github.com/rancher/longhorn-product-docs/pull/360) | `1.8.x` EOL |
 | [1321](https://github.com/longhorn/website/pull/1321) | To be | `v1.11.1` changes |
-| [1320](https://github.com/longhorn/website/pull/1320) | To be | `v1.11.1` changes |
+| [1320](https://github.com/longhorn/website/pull/1320) | N/A | `v1.11.1` doc creation |
 | [1319](https://github.com/longhorn/website/pull/1319) | To be | |
 | [1318](https://github.com/longhorn/website/pull/1318) | | PR Open|
 | [1317](https://github.com/longhorn/website/pull/1317) | [357](https://github.com/rancher/longhorn-product-docs/pull/357) | |
