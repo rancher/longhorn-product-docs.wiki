@@ -2,9 +2,10 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1326](https://github.com/longhorn/website/pull/1326) | []() | `ingress-nginx` changes | 
+| [1327](https://github.com/longhorn/website/pull/1327) | [363](https://github.com/rancher/longhorn-product-docs/pull/361) | `ingress-nginx` changes | 
+| [1326](https://github.com/longhorn/website/pull/1326) | [363](https://github.com/rancher/longhorn-product-docs/pull/361) | `ingress-nginx` changes | 
 | [1325](https://github.com/longhorn/website/pull/1325) | [361](https://github.com/rancher/longhorn-product-docs/pull/361)| |
-| [1324](https://github.com/longhorn/website/pull/1324) | []() | `ingress-nginx` changes |
+| [1324](https://github.com/longhorn/website/pull/1324) | [363](https://github.com/rancher/longhorn-product-docs/pull/361) | `ingress-nginx` changes |
 | [1323](https://github.com/longhorn/website/pull/1323) | N/A | Fix build log error |
 | [1322](https://github.com/longhorn/website/pull/1322) | [360](https://github.com/rancher/longhorn-product-docs/pull/360) | `1.8.x` EOL |
 | [1321](https://github.com/longhorn/website/pull/1321) | [361](https://github.com/rancher/longhorn-product-docs/pull/361) | |
