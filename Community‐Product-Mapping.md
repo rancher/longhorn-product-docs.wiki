@@ -2,6 +2,8 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
+| [1330](https://github.com/longhorn/website/pull/1330) | To be | |
+| [1329](https://github.com/longhorn/website/pull/1329) | PR Open | |
 | [1328](https://github.com/longhorn/website/pull/1328) | To be | |
 | [1327](https://github.com/longhorn/website/pull/1327) | [363](https://github.com/rancher/longhorn-product-docs/pull/363) | `ingress-nginx` changes | 
 | [1326](https://github.com/longhorn/website/pull/1326) | [363](https://github.com/rancher/longhorn-product-docs/pull/363) | `ingress-nginx` changes | 
