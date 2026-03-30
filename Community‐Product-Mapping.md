@@ -8,7 +8,7 @@ The following table contains information about content added to and excluded fro
 | [1334](https://github.com/longhorn/website/pull/1334) | PR Open | Maybe used to handle security issue |
 | [1333](https://github.com/longhorn/website/pull/1333) | PR Open | |
 | [1332](https://github.com/longhorn/website/pull/1332) | N/A | GH-Action Tag |
-| [1331](https://github.com/longhorn/website/pull/1331) | PR Open | |
+| [1331](https://github.com/longhorn/website/pull/1331) | To be | |
 | [1330](https://github.com/longhorn/website/pull/1330) | To be | |
 | [1329](https://github.com/longhorn/website/pull/1329) | To be | |
 | [1328](https://github.com/longhorn/website/pull/1328) | To be | |
