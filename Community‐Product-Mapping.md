@@ -2,6 +2,7 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
+| [1335](https://github.com/longhorn/website/pull/1335) | PR Open | |
 | [1334](https://github.com/longhorn/website/pull/1334) | PR Open | Maybe used to handle security issue |
 | [1333](https://github.com/longhorn/website/pull/1333) | PR Open | |
 | [1332](https://github.com/longhorn/website/pull/1332) | N/A | GH-Action Tag |
