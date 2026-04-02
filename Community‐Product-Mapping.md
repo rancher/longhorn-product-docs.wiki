@@ -5,16 +5,16 @@ The following table contains information about content added to and excluded fro
 | [1340](https://github.com/longhorn/website/pull/1340) | N/A | KB Article |
 | [1339](https://github.com/longhorn/website/pull/1339) | PR Open | |
 | [1338](https://github.com/longhorn/website/pull/1338) | N/A | KB Article |
-| [1337](https://github.com/longhorn/website/pull/1337) | To be | |
-| [1336](https://github.com/longhorn/website/pull/1336) | To be | |
+| [1337](https://github.com/longhorn/website/pull/1337) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
+| [1336](https://github.com/longhorn/website/pull/1336) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
 | [1335](https://github.com/longhorn/website/pull/1335) | PR Open | |
 | [1334](https://github.com/longhorn/website/pull/1334) | N/A | Security issue |
-| [1333](https://github.com/longhorn/website/pull/1333) | To be | |
+| [1333](https://github.com/longhorn/website/pull/1333) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
 | [1332](https://github.com/longhorn/website/pull/1332) | N/A | GH-Action Tag |
-| [1331](https://github.com/longhorn/website/pull/1331) | To be | |
-| [1330](https://github.com/longhorn/website/pull/1330) | To be | |
-| [1329](https://github.com/longhorn/website/pull/1329) | To be | |
-| [1328](https://github.com/longhorn/website/pull/1328) | To be | |
+| [1331](https://github.com/longhorn/website/pull/1331) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
+| [1330](https://github.com/longhorn/website/pull/1330) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
+| [1329](https://github.com/longhorn/website/pull/1329) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
+| [1328](https://github.com/longhorn/website/pull/1328) | [369](https://github.com/rancher/longhorn-product-docs/pull/369) | |
 | [1327](https://github.com/longhorn/website/pull/1327) | [363](https://github.com/rancher/longhorn-product-docs/pull/363) | `ingress-nginx` changes | 
 | [1326](https://github.com/longhorn/website/pull/1326) | [363](https://github.com/rancher/longhorn-product-docs/pull/363) | `ingress-nginx` changes | 
 | [1325](https://github.com/longhorn/website/pull/1325) | [361](https://github.com/rancher/longhorn-product-docs/pull/361)| |
