@@ -219,7 +219,7 @@ The following table contains information about content added to and excluded fro
 | [1129](https://github.com/longhorn/website/pull/1129) | N/A | Blog Update |
 | [1128](https://github.com/longhorn/website/pull/1128) | N/A | UI update |
 | [1127](https://github.com/longhorn/website/pull/1127) | [227](https://github.com/rancher/longhorn-product-docs/pull/227) | |
-| [1126](https://github.com/longhorn/website/pull/1126) | To be | `1.8.3` update |
+| [1126](https://github.com/longhorn/website/pull/1126) | N/A | `1.8.3` unsupported now |
 | [1125](https://github.com/longhorn/website/pull/1125) | [237](https://github.com/rancher/longhorn-product-docs/pull/237) | |
 | [1124](https://github.com/longhorn/website/pull/1124) | [237](https://github.com/rancher/longhorn-product-docs/pull/237) | |
 | [1123](https://github.com/longhorn/website/pull/1123) | [222](https://github.com/rancher/longhorn-product-docs/pull/222) | |
