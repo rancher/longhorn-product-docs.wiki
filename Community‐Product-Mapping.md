@@ -100,7 +100,7 @@ The following table contains information about content added to and excluded fro
 | [1249](https://github.com/longhorn/website/pull/1249) | [314](https://github.com/rancher/longhorn-product-docs/pull/314) | |
 | [1248](https://github.com/longhorn/website/pull/1248) | [314](https://github.com/rancher/longhorn-product-docs/pull/314) | |
 | [1247](https://github.com/longhorn/website/pull/1247) | | Already Done |
-| [1246](https://github.com/longhorn/website/pull/1246) | | PR Open |
+| [1246](https://github.com/longhorn/website/pull/1246) | N/A | PR Closed |
 | [1245](https://github.com/longhorn/website/pull/1245) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | `1.9.3` release |
 | [1244](https://github.com/longhorn/website/pull/1244) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
 | [1243](https://github.com/longhorn/website/pull/1243) | [311](https://github.com/rancher/longhorn-product-docs/pull/311) | |
