@@ -3,7 +3,7 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1347](https://github.com/longhorn/website/pull/1347) | N/A | GitHub Action |
-| [1346](https://github.com/longhorn/website/pull/1346) | To be | |
+| [1346](https://github.com/longhorn/website/pull/1346) | [376](https://github.com/rancher/longhorn-product-docs/pull/376) | |
 | [1345](https://github.com/longhorn/website/pull/1345) | [373](https://github.com/rancher/longhorn-product-docs/pull/373) | |
 | [1344](https://github.com/longhorn/website/pull/1344) | [373](https://github.com/rancher/longhorn-product-docs/pull/373) | |
 | [1343](https://github.com/longhorn/website/pull/1343) | N/A | PR Closed |
@@ -31,7 +31,7 @@ The following table contains information about content added to and excluded fro
 | [1321](https://github.com/longhorn/website/pull/1321) | [361](https://github.com/rancher/longhorn-product-docs/pull/361) | |
 | [1320](https://github.com/longhorn/website/pull/1320) | N/A | `v1.11.1` doc creation |
 | [1319](https://github.com/longhorn/website/pull/1319) | [361](https://github.com/rancher/longhorn-product-docs/pull/361) | |
-| [1318](https://github.com/longhorn/website/pull/1318) | To be | |
+| [1318](https://github.com/longhorn/website/pull/1318) | [376](https://github.com/rancher/longhorn-product-docs/pull/376) | |
 | [1317](https://github.com/longhorn/website/pull/1317) | [357](https://github.com/rancher/longhorn-product-docs/pull/357) | |
 | [1316](https://github.com/longhorn/website/pull/1316) | [361](https://github.com/rancher/longhorn-product-docs/pull/361) | |
 | [1315](https://github.com/longhorn/website/pull/1315) | [373](https://github.com/rancher/longhorn-product-docs/pull/373) | |
