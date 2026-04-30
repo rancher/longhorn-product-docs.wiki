@@ -14,8 +14,8 @@ The following table contains information about SUSE Storage (Longhorn) release d
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
 | `v1.11.2` |            | Community + Customer | Yes |
-| `v1.11.1` | 03/16/2026 | Community + Customer |     |
-| `v1.11.0` | 01/29/2026 | Community            |     |
+| `v1.11.1` | 03/12/2026 | Community + Customer |     |
+| `v1.11.0` | 01/28/2026 | Community            |     |
 
 ### `v.10.x`:
 
