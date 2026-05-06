@@ -9,7 +9,7 @@ The following table contains information about content added to and excluded fro
 | [1351](https://github.com/longhorn/website/pull/1351) | [384](https://github.com/rancher/longhorn-product-docs/pull/384) | |
 | [1350](https://github.com/longhorn/website/pull/1350) | PR Open | |
 | [1349](https://github.com/longhorn/website/pull/1349) | [384](https://github.com/rancher/longhorn-product-docs/pull/384), Some part to be | Has `1.10.3` changes |
-| [1348](https://github.com/longhorn/website/pull/1348) | To be | Has `1.10.3` changes |
+| [1348](https://github.com/longhorn/website/pull/1348) | , Some part to be | Has `1.10.3` changes |
 | [1347](https://github.com/longhorn/website/pull/1347) | N/A | GitHub Action |
 | [1346](https://github.com/longhorn/website/pull/1346) | [376](https://github.com/rancher/longhorn-product-docs/pull/376) | |
 | [1345](https://github.com/longhorn/website/pull/1345) | [373](https://github.com/rancher/longhorn-product-docs/pull/373) | |
