@@ -6,36 +6,37 @@ The following table contains information about SUSE Storage (Longhorn) release d
 
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
-| `v1.12.1` |            | Community + Customer | Yes |
-| `v1.12.0` |            | Community            | Yes |
+| `v1.12.1` |            | Community + Prime | Yes |
+| `v1.12.0` |            | Community         | Yes |
 
 ### `v1.11.x`:
 
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
-| `v1.11.2` |            | Community + Customer | Yes |
-| `v1.11.1` | 03/12/2026 | Community + Customer |     |
-| `v1.11.0` | 01/28/2026 | Community            |     |
+| `v1.11.2` |             | Community + Prime | Yes |
+| `v1.11.1` | 12 Mar 2026 | Community + Prime |     |
+| `v1.11.0` | 28 Jan 2026 | Community         |     |
 
 ### `v.10.x`:
 
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
-| `v1.10.3` |            | Community + Customer | Yes |
-| `v1.10.2` | 01/28/2026 | Community + Customer |     |
-| `v1.10.1` | 12/11/2025 | Community + Customer |     |
-| `v1.10.0` | 25/09/2025 | Community            |     |
+| `v1.10.4` |            | Community + Prime | Yes |
+| `v1.10.3` | 10 May 2026 | Prime            |     |
+| `v1.10.2` | 28 Jan 2026 | Prime            |     |
+| `v1.10.1` | 12 Nov 2025 | Prime            |     |
+| `v1.10.0` | 25 Sep 2025 | Community        |     |
 
 ### `v1.9.x`:
 
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
-| `v1.9.5`  | 07/05/2026 | Customer             |     |
-| `v1.9.4`  | 23/12/2025 | Customer             |     |
-| `v1.9.3`  | 19/11/2025 | Community + Customer |     |
-| `v1.9.2`  | 24/09/2025 | Community + Customer |     |
-| `v1.9.1`  | 24/07/2025 | Community + Customer |     |
-| `v1.9.0`  | 27/05/2025 | Community            |     |
+| `v1.9.5`  | 07 May 2026 | Prime             |     |
+| `v1.9.4`  | 23 Dec 2025 | Prime             |     |
+| `v1.9.3`  | 19 Nov 2025 | Community + Prime |     |
+| `v1.9.2`  | 24 Sep 2025 | Community + Prime |     |
+| `v1.9.1`  | 24 Jul 2025 | Community + Prime |     |
+| `v1.9.0`  | 27 May 2025 | Community         |     |
 
 ## Deprecated Versions
 
