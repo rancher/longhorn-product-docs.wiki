@@ -8,7 +8,7 @@ The following table contains information about content added to and excluded fro
 | [1353](https://github.com/longhorn/website/pull/1353) | [384](https://github.com/rancher/longhorn-product-docs/pull/384) | |
 | [1352](https://github.com/longhorn/website/pull/1352) | [385](https://github.com/rancher/longhorn-product-docs/pull/385) | |
 | [1351](https://github.com/longhorn/website/pull/1351) | [384](https://github.com/rancher/longhorn-product-docs/pull/384) | |
-| [1350](https://github.com/longhorn/website/pull/1350) | PR Open | |
+| [1350](https://github.com/longhorn/website/pull/1350) | To be | |
 | [1349](https://github.com/longhorn/website/pull/1349) | [384](https://github.com/rancher/longhorn-product-docs/pull/384), [385](https://github.com/rancher/longhorn-product-docs/pull/385), Some part to be | Has `1.10.3` changes |
 | [1348](https://github.com/longhorn/website/pull/1348) | [385](https://github.com/rancher/longhorn-product-docs/pull/385), Some part to be | Has `1.10.3` changes |
 | [1347](https://github.com/longhorn/website/pull/1347) | N/A | GitHub Action |
