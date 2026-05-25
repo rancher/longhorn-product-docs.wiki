@@ -15,7 +15,7 @@ The following table contains information about content added to and excluded fro
 | [1361](https://github.com/longhorn/website/pull/1361) | To be | |
 | [1360](https://github.com/longhorn/website/pull/1360) | [393](https://github.com/rancher/longhorn-product-docs/pull/393) | |
 | [1359](https://github.com/longhorn/website/pull/1359) | To be | |
-| [1358](https://github.com/longhorn/website/pull/1358) | | PR Open |
+| [1358](https://github.com/longhorn/website/pull/1358) | To be | |
 | [1357](https://github.com/longhorn/website/pull/1357) | To be | |
 | [1356](https://github.com/longhorn/website/pull/1356) | N/A | KB Article |
 | [1355](https://github.com/longhorn/website/pull/1355) | [384](https://github.com/rancher/longhorn-product-docs/pull/384) | |
