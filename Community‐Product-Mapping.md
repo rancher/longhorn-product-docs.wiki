@@ -2,23 +2,23 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1373](https://github.com/longhorn/website/pull/1373) | To be | |
-| [1372](https://github.com/longhorn/website/pull/1372) | To be | |
-| [1371](https://github.com/longhorn/website/pull/1371) | To be | |
-| [1370](https://github.com/longhorn/website/pull/1370) | To be | |
-| [1369](https://github.com/longhorn/website/pull/1369) | To be | |
-| [1368](https://github.com/longhorn/website/pull/1368) | To be | |
-| [1367](https://github.com/longhorn/website/pull/1367) | To be | |
-| [1366](https://github.com/longhorn/website/pull/1366) | To be | |
-| [1365](https://github.com/longhorn/website/pull/1365) | To be | |
-| [1364](https://github.com/longhorn/website/pull/1364) | To be | |
-| [1363](https://github.com/longhorn/website/pull/1363) | To be | |
-| [1362](https://github.com/longhorn/website/pull/1362) | To be | |
-| [1361](https://github.com/longhorn/website/pull/1361) | To be | |
+| [1373](https://github.com/longhorn/website/pull/1373) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1372](https://github.com/longhorn/website/pull/1372) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1371](https://github.com/longhorn/website/pull/1371) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1370](https://github.com/longhorn/website/pull/1370) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1369](https://github.com/longhorn/website/pull/1369) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1368](https://github.com/longhorn/website/pull/1368) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1367](https://github.com/longhorn/website/pull/1367) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1366](https://github.com/longhorn/website/pull/1366) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1365](https://github.com/longhorn/website/pull/1365) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1364](https://github.com/longhorn/website/pull/1364) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1363](https://github.com/longhorn/website/pull/1363) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1362](https://github.com/longhorn/website/pull/1362) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1361](https://github.com/longhorn/website/pull/1361) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
 | [1360](https://github.com/longhorn/website/pull/1360) | [393](https://github.com/rancher/longhorn-product-docs/pull/393) | |
-| [1359](https://github.com/longhorn/website/pull/1359) | To be | |
-| [1358](https://github.com/longhorn/website/pull/1358) | To be | |
-| [1357](https://github.com/longhorn/website/pull/1357) | To be | |
+| [1359](https://github.com/longhorn/website/pull/1359) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1358](https://github.com/longhorn/website/pull/1358) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
+| [1357](https://github.com/longhorn/website/pull/1357) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
 | [1356](https://github.com/longhorn/website/pull/1356) | N/A | KB Article |
 | [1355](https://github.com/longhorn/website/pull/1355) | [384](https://github.com/rancher/longhorn-product-docs/pull/384) | |
 | [1354](https://github.com/longhorn/website/pull/1354) | N/A | Website Footer Change |
