@@ -3,12 +3,12 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1380](https://github.com/longhorn/website/pull/1380) | To be but later | `v.1.13` doc creation |
-| [1379](https://github.com/longhorn/website/pull/1379) | To be | |
-| [1378](https://github.com/longhorn/website/pull/1378) | To be | |
-| [1377](https://github.com/longhorn/website/pull/1377) | To be | |
-| [1376](https://github.com/longhorn/website/pull/1376) | To be | |
+| [1379](https://github.com/longhorn/website/pull/1379) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
+| [1378](https://github.com/longhorn/website/pull/1378) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
+| [1377](https://github.com/longhorn/website/pull/1377) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
+| [1376](https://github.com/longhorn/website/pull/1376) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
 | [1375](https://github.com/longhorn/website/pull/1375) | N/A | PR Closed |
-| [1374](https://github.com/longhorn/website/pull/1374) | To be | |
+| [1374](https://github.com/longhorn/website/pull/1374) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
 | [1373](https://github.com/longhorn/website/pull/1373) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
 | [1372](https://github.com/longhorn/website/pull/1372) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
 | [1371](https://github.com/longhorn/website/pull/1371) | [395](https://github.com/rancher/longhorn-product-docs/pull/395) | |
