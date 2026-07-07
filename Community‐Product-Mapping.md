@@ -7,7 +7,7 @@ The following table contains information about content added to and excluded fro
 | [1390](https://github.com/longhorn/website/pull/1390) | | To be |
 | [1389](https://github.com/longhorn/website/pull/1389) | | PR Open |
 | [1388](https://github.com/longhorn/website/pull/1388) | | PR Open |
-| [1387](https://github.com/longhorn/website/pull/1387) | | To be |
+| [1387](https://github.com/longhorn/website/pull/1387) | To be but later | `v1.11.4` doc creation |
 | [1386](https://github.com/longhorn/website/pull/1386) | | PR Open |
 | [1385](https://github.com/longhorn/website/pull/1385) | | To be |
 | [1384](https://github.com/longhorn/website/pull/1384) | | Has `v1.13` changes but already done |
