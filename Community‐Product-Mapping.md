@@ -10,7 +10,7 @@ The following table contains information about content added to and excluded fro
 | [1387](https://github.com/longhorn/website/pull/1387) | | To be |
 | [1386](https://github.com/longhorn/website/pull/1386) | | PR Open |
 | [1385](https://github.com/longhorn/website/pull/1385) | | To be |
-| [1384](https://github.com/longhorn/website/pull/1384) | | To be |
+| [1384](https://github.com/longhorn/website/pull/1384) | To be but later | Has `v1.13` changes |
 | [1383](https://github.com/longhorn/website/pull/1383) | | PR Open, Need review |
 | [1382](https://github.com/longhorn/website/pull/1382) | N/A | Not supported in SUSE Storage |
 | [1381](https://github.com/longhorn/website/pull/1381) | | PR Open |
