@@ -13,10 +13,10 @@ The following table contains information about content added to and excluded fro
 | [1392](https://github.com/longhorn/website/pull/1392) | N/A | Config fix |
 | [1391](https://github.com/longhorn/website/pull/1391) | To be but later | Has `v1.13` changes |
 | [1390](https://github.com/longhorn/website/pull/1390) | [418](https://github.com/rancher/longhorn-product-docs/pull/418) | |
-| [1389](https://github.com/longhorn/website/pull/1389) | | PR Open |
+| [1389](https://github.com/longhorn/website/pull/1389) | To be | |
 | [1388](https://github.com/longhorn/website/pull/1388) | | PR Open |
 | [1387](https://github.com/longhorn/website/pull/1387) | To be but later | `v1.11.4` doc creation |
-| [1386](https://github.com/longhorn/website/pull/1386) | | PR Open |
+| [1386](https://github.com/longhorn/website/pull/1386) | To be | |
 | [1385](https://github.com/longhorn/website/pull/1385) | [418](https://github.com/rancher/longhorn-product-docs/pull/418) | |
 | [1384](https://github.com/longhorn/website/pull/1384) | | Has `v1.13` changes but already done |
 | [1383](https://github.com/longhorn/website/pull/1383) | | PR Open, Need review |
