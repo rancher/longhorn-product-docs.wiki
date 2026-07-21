@@ -3,7 +3,7 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1403](https://github.com/longhorn/website/pull/1403) | To be | |
-| [1402](https://github.com/longhorn/website/pull/1402) | | PR Open |
+| [1402](https://github.com/longhorn/website/pull/1402) | To be | |
 | [1401](https://github.com/longhorn/website/pull/1401) | N/A | Website Update |
 | [1400](https://github.com/longhorn/website/pull/1400) | | PR Open |
 | [1399](https://github.com/longhorn/website/pull/1399) | N/A | KB Article |
