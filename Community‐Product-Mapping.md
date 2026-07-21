@@ -7,9 +7,9 @@ The following table contains information about content added to and excluded fro
 | [1401](https://github.com/longhorn/website/pull/1401) | N/A | Website Update |
 | [1400](https://github.com/longhorn/website/pull/1400) | | PR Open |
 | [1399](https://github.com/longhorn/website/pull/1399) | N/A | KB Article |
-| [1398](https://github.com/longhorn/website/pull/1398) | To be but later | Has `v11.3` changes |
+| [1398](https://github.com/longhorn/website/pull/1398) | To be but later | Has `v1.13` changes |
 | [1397](https://github.com/longhorn/website/pull/1397) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
-| [1396](https://github.com/longhorn/website/pull/1396) | To be but later | Has `v11.3` changes |
+| [1396](https://github.com/longhorn/website/pull/1396) | To be but later | Has `v1.13` changes |
 | [1395](https://github.com/longhorn/website/pull/1395) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
 | [1394](https://github.com/longhorn/website/pull/1394) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
 | [1393](https://github.com/longhorn/website/pull/1393) | To be | |
