@@ -12,9 +12,9 @@ The following table contains information about content added to and excluded fro
 | [1396](https://github.com/longhorn/website/pull/1396) | To be but later | Has `v11.3` changes |
 | [1395](https://github.com/longhorn/website/pull/1395) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
 | [1394](https://github.com/longhorn/website/pull/1394) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
-| [1393](https://github.com/longhorn/website/pull/1393) | To be but later | Has `v11.3` changes |
+| [1393](https://github.com/longhorn/website/pull/1393) | To be | |
 | [1392](https://github.com/longhorn/website/pull/1392) | N/A | Config fix |
-| [1391](https://github.com/longhorn/website/pull/1391) | To be but later | Has `v11.3` changes |
+| [1391](https://github.com/longhorn/website/pull/1391) | To be but later | Has `v1.13` changes |
 | [1390](https://github.com/longhorn/website/pull/1390) | [418](https://github.com/rancher/longhorn-product-docs/pull/418) | |
 | [1389](https://github.com/longhorn/website/pull/1389) | [424](https://github.com/rancher/longhorn-product-docs/pull/424). Some parts to be | Has `v1.13` changes, only this left: `content/docs/1.13.0/advanced-resources/v2-data-engine/ublk-frontend-support.md` |
 | [1388](https://github.com/longhorn/website/pull/1388) | | PR Open |
