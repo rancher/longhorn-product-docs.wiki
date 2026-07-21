@@ -25,7 +25,7 @@ The following table contains information about content added to and excluded fro
 | [1383](https://github.com/longhorn/website/pull/1383) | | PR Open, Need review |
 | [1382](https://github.com/longhorn/website/pull/1382) | N/A | Not supported in SUSE Storage |
 | [1381](https://github.com/longhorn/website/pull/1381) | | PR Open |
-| [1380](https://github.com/longhorn/website/pull/1380) | To be but later | `v.11.3` doc creation |
+| [1380](https://github.com/longhorn/website/pull/1380) | To be but later | `v.1.13` doc creation |
 | [1379](https://github.com/longhorn/website/pull/1379) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
 | [1378](https://github.com/longhorn/website/pull/1378) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
 | [1377](https://github.com/longhorn/website/pull/1377) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
