@@ -49,3 +49,5 @@ The following table contains information about SUSE Storage (Longhorn) release d
 
 - [Support Matrix](https://www.suse.com/suse-longhorn/support-matrix/all-supported-versions/longhorn-v1-9-x/)
 - [Product Lifecycle](https://www.suse.com/lifecycle#suse-storage)
+- [Longhorn Release Notes](https://github.com/longhorn/longhorn/tree/master/CHANGELOG)
+- [SUSE Storage Release Notes](https://github.com/rancher/suse-storage/releases)
