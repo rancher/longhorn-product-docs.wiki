@@ -4,13 +4,13 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1425](https://github.com/longhorn/website/pull/1425) | | PR Open |
 | [1424](https://github.com/longhorn/website/pull/1424) | To be | |
-| [1423](https://github.com/longhorn/website/pull/1423) | To be | |
-| [1422](https://github.com/longhorn/website/pull/1422) | To be | |
-| [1421](https://github.com/longhorn/website/pull/1421) | To be | |
+| [1423](https://github.com/longhorn/website/pull/1423) | To be but later | Has `v1.13` changes |
+| [1422](https://github.com/longhorn/website/pull/1422) | To be but later | Has `v1.13` changes |
+| [1421](https://github.com/longhorn/website/pull/1421) | To be at time of v1.12.1 release | Release `v1.12.1`, `v1.12.2` doc creation |
 | [1420](https://github.com/longhorn/website/pull/1420) | To be | |
 | [1419](https://github.com/longhorn/website/pull/1419) | To be | |
 | [1418](https://github.com/longhorn/website/pull/1418) | To be | |
-| [1417](https://github.com/longhorn/website/pull/1417) | | PR Open |
+| [1417](https://github.com/longhorn/website/pull/1417) | To be | |
 | [1416](https://github.com/longhorn/website/pull/1416) | To be | |
 | [1415](https://github.com/longhorn/website/pull/1415) | To be | |
 | [1414](https://github.com/longhorn/website/pull/1414) | | PR Open |
