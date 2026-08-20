@@ -13,7 +13,7 @@ The following table contains information about SUSE Storage (Longhorn) release d
 
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
-| `v1.11.3` |             | Community + Prime |     |
+| `v1.11.3` | 01 Jul 2026 | Community + Prime |     |
 | `v1.11.2` | 04 May 2026 | Community + Prime |     |
 | `v1.11.1` | 12 Mar 2026 | Community + Prime |     |
 | `v1.11.0` | 28 Jan 2026 | Community         |     |
@@ -22,7 +22,7 @@ The following table contains information about SUSE Storage (Longhorn) release d
 
 | Version | Release Date | Target | Under Development |
 | --- | --- | --- | ---  |
-| `v1.10.4` |             | Community + Prime |     |
+| `v1.10.4` | 11 Jun 2026 | Community + Prime |     |
 | `v1.10.3` | 11 May 2026 | Community + Prime |     |
 | `v1.10.2` | 28 Jan 2026 | Community + Prime |     |
 | `v1.10.1` | 12 Nov 2025 | Community + Prime |     |
