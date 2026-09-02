@@ -3,23 +3,23 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1438](https://github.com/longhorn/website/pull/1438) | | PR Open |
-| [1437](https://github.com/longhorn/website/pull/1437) | To be | |
-| [1436](https://github.com/longhorn/website/pull/1436) | To be | |
+| [1437](https://github.com/longhorn/website/pull/1437) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
+| [1436](https://github.com/longhorn/website/pull/1436) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1435](https://github.com/longhorn/website/pull/1435) | | PR Open |
-| [1434](https://github.com/longhorn/website/pull/1434) | To be | |
-| [1433](https://github.com/longhorn/website/pull/1433) | To be | |
+| [1434](https://github.com/longhorn/website/pull/1434) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
+| [1433](https://github.com/longhorn/website/pull/1433) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1432](https://github.com/longhorn/website/pull/1432) | | PR Open |
-| [1431](https://github.com/longhorn/website/pull/1431) | To be | |
+| [1431](https://github.com/longhorn/website/pull/1431) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1430](https://github.com/longhorn/website/pull/1430) | N/A | KB Article |
 | [1429](https://github.com/longhorn/website/pull/1429) | | PR Open |
-| [1428](https://github.com/longhorn/website/pull/1428) | To be | |
+| [1428](https://github.com/longhorn/website/pull/1428) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1427](https://github.com/longhorn/website/pull/1427) | | PR Open |
 | [1426](https://github.com/longhorn/website/pull/1426) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1425](https://github.com/longhorn/website/pull/1425) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1424](https://github.com/longhorn/website/pull/1424) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
-| [1423](https://github.com/longhorn/website/pull/1423) | To be but later | Has `v1.13` changes |
-| [1422](https://github.com/longhorn/website/pull/1422) | To be but later | Has `v1.13` changes |
-| [1421](https://github.com/longhorn/website/pull/1421) | To be at time of v1.12.1 release | Release `v1.12.1`, `v1.12.2` doc creation |
+| [1423](https://github.com/longhorn/website/pull/1423) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
+| [1422](https://github.com/longhorn/website/pull/1422) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
+| [1421](https://github.com/longhorn/website/pull/1421) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | Release `v1.12.1`, `v1.12.2` doc creation |
 | [1420](https://github.com/longhorn/website/pull/1420) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1419](https://github.com/longhorn/website/pull/1419) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1418](https://github.com/longhorn/website/pull/1418) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
@@ -28,33 +28,33 @@ The following table contains information about content added to and excluded fro
 | [1415](https://github.com/longhorn/website/pull/1415) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1414](https://github.com/longhorn/website/pull/1414) | | PR Open |
 | [1413](https://github.com/longhorn/website/pull/1413) | N/A  | |
-| [1412](https://github.com/longhorn/website/pull/1412) | To be but later | Has `v1.13` changes |
+| [1412](https://github.com/longhorn/website/pull/1412) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1411](https://github.com/longhorn/website/pull/1411) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
-| [1410](https://github.com/longhorn/website/pull/1410) | [430](https://github.com/rancher/longhorn-product-docs/pull/430), Some part to be | Has `v1.13` changes as well, `v1.12.x` has been added |
+| [1410](https://github.com/longhorn/website/pull/1410) | [430](https://github.com/rancher/longhorn-product-docs/pull/430), [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1409](https://github.com/longhorn/website/pull/1409) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
 | [1408](https://github.com/longhorn/website/pull/1408) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
 | [1407](https://github.com/longhorn/website/pull/1407) | | PR Open |
 | [1406](https://github.com/longhorn/website/pull/1406) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
-| [1405](https://github.com/longhorn/website/pull/1405) | To be but later | Has `v1.13` changes |
+| [1405](https://github.com/longhorn/website/pull/1405) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1404](https://github.com/longhorn/website/pull/1404) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1403](https://github.com/longhorn/website/pull/1403) | [426](https://github.com/rancher/longhorn-product-docs/pull/426) | |
 | [1402](https://github.com/longhorn/website/pull/1402) | [426](https://github.com/rancher/longhorn-product-docs/pull/426) | |
 | [1401](https://github.com/longhorn/website/pull/1401) | N/A | Website Update |
 | [1400](https://github.com/longhorn/website/pull/1400) | [426](https://github.com/rancher/longhorn-product-docs/pull/426), [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
 | [1399](https://github.com/longhorn/website/pull/1399) | N/A | KB Article |
-| [1398](https://github.com/longhorn/website/pull/1398) | To be but later | Has `v1.13` changes |
+| [1398](https://github.com/longhorn/website/pull/1398) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1397](https://github.com/longhorn/website/pull/1397) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
-| [1396](https://github.com/longhorn/website/pull/1396) | To be but later | Has `v1.13` changes |
+| [1396](https://github.com/longhorn/website/pull/1396) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1395](https://github.com/longhorn/website/pull/1395) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
 | [1394](https://github.com/longhorn/website/pull/1394) | [424](https://github.com/rancher/longhorn-product-docs/pull/424) | |
 | [1393](https://github.com/longhorn/website/pull/1393) | [426](https://github.com/rancher/longhorn-product-docs/pull/426) | |
 | [1392](https://github.com/longhorn/website/pull/1392) | N/A | Config fix |
-| [1391](https://github.com/longhorn/website/pull/1391) | To be but later | Has `v1.13` changes |
+| [1391](https://github.com/longhorn/website/pull/1391) | [443](https://github.com/rancher/longhorn-product-docs/pull/443)| |
 | [1390](https://github.com/longhorn/website/pull/1390) | [418](https://github.com/rancher/longhorn-product-docs/pull/418) | |
-| [1389](https://github.com/longhorn/website/pull/1389) | [424](https://github.com/rancher/longhorn-product-docs/pull/424). Some parts to be | Has `v1.13` changes, only this left: `content/docs/1.13.0/advanced-resources/v2-data-engine/ublk-frontend-support.md` |
+| [1389](https://github.com/longhorn/website/pull/1389) | [424](https://github.com/rancher/longhorn-product-docs/pull/424), [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1388](https://github.com/longhorn/website/pull/1388) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
 | [1387](https://github.com/longhorn/website/pull/1387) | [426](https://github.com/rancher/longhorn-product-docs/pull/426) | |
-| [1386](https://github.com/longhorn/website/pull/1386) | To be but later | Has `v1.13` changes |
+| [1386](https://github.com/longhorn/website/pull/1386) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1385](https://github.com/longhorn/website/pull/1385) | [418](https://github.com/rancher/longhorn-product-docs/pull/418) | |
 | [1384](https://github.com/longhorn/website/pull/1384) | | Has `v1.13` changes but already done |
 | [1383](https://github.com/longhorn/website/pull/1383) | | PR Open, Need review |
