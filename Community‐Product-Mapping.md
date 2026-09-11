@@ -11,7 +11,7 @@ The following table contains information about content added to and excluded fro
 | [1438](https://github.com/longhorn/website/pull/1438) | | PR Open |
 | [1437](https://github.com/longhorn/website/pull/1437) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1436](https://github.com/longhorn/website/pull/1436) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
-| [1435](https://github.com/longhorn/website/pull/1435) | | PR Open |
+| [1435](https://github.com/longhorn/website/pull/1435) | To be | |
 | [1434](https://github.com/longhorn/website/pull/1434) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1433](https://github.com/longhorn/website/pull/1433) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1432](https://github.com/longhorn/website/pull/1432) | | PR Open |
@@ -39,7 +39,7 @@ The following table contains information about content added to and excluded fro
 | [1410](https://github.com/longhorn/website/pull/1410) | [430](https://github.com/rancher/longhorn-product-docs/pull/430), [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1409](https://github.com/longhorn/website/pull/1409) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
 | [1408](https://github.com/longhorn/website/pull/1408) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
-| [1407](https://github.com/longhorn/website/pull/1407) | | PR Open |
+| [1407](https://github.com/longhorn/website/pull/1407) | | PR Closed by GitHub |
 | [1406](https://github.com/longhorn/website/pull/1406) | [430](https://github.com/rancher/longhorn-product-docs/pull/430) | |
 | [1405](https://github.com/longhorn/website/pull/1405) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1404](https://github.com/longhorn/website/pull/1404) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
@@ -63,7 +63,7 @@ The following table contains information about content added to and excluded fro
 | [1386](https://github.com/longhorn/website/pull/1386) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1385](https://github.com/longhorn/website/pull/1385) | [418](https://github.com/rancher/longhorn-product-docs/pull/418) | |
 | [1384](https://github.com/longhorn/website/pull/1384) | | Has `v1.13` changes but already done |
-| [1383](https://github.com/longhorn/website/pull/1383) | | PR Open, Need review |
+| [1383](https://github.com/longhorn/website/pull/1383) | | PR Closed by GitHub  |
 | [1382](https://github.com/longhorn/website/pull/1382) | N/A | Not supported in SUSE Storage |
 | [1381](https://github.com/longhorn/website/pull/1381) | To be | |
 | [1380](https://github.com/longhorn/website/pull/1380) | [426](https://github.com/rancher/longhorn-product-docs/pull/426) | |
