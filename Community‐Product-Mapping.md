@@ -6,21 +6,21 @@ The following table contains information about content added to and excluded fro
 | [1446](https://github.com/longhorn/website/pull/1446) | | PR Open |
 | [1445](https://github.com/longhorn/website/pull/1445) | | PR Open |
 | [1444](https://github.com/longhorn/website/pull/1444) | | PR Open |
-| [1443](https://github.com/longhorn/website/pull/1443) | To be | |
-| [1442](https://github.com/longhorn/website/pull/1442) | To be | |
-| [1441](https://github.com/longhorn/website/pull/1441) | To be | |
-| [1440](https://github.com/longhorn/website/pull/1440) | To be | |
+| [1443](https://github.com/longhorn/website/pull/1443) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
+| [1442](https://github.com/longhorn/website/pull/1442) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
+| [1441](https://github.com/longhorn/website/pull/1441) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
+| [1440](https://github.com/longhorn/website/pull/1440) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1439](https://github.com/longhorn/website/pull/1439) | N/A | Already added |
-| [1438](https://github.com/longhorn/website/pull/1438) | To be | |
+| [1438](https://github.com/longhorn/website/pull/1438) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1437](https://github.com/longhorn/website/pull/1437) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1436](https://github.com/longhorn/website/pull/1436) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
-| [1435](https://github.com/longhorn/website/pull/1435) | To be | |
+| [1435](https://github.com/longhorn/website/pull/1435) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1434](https://github.com/longhorn/website/pull/1434) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1433](https://github.com/longhorn/website/pull/1433) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1432](https://github.com/longhorn/website/pull/1432) | | PR Open |
 | [1431](https://github.com/longhorn/website/pull/1431) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1430](https://github.com/longhorn/website/pull/1430) | N/A | KB Article |
-| [1429](https://github.com/longhorn/website/pull/1429) | To be | |
+| [1429](https://github.com/longhorn/website/pull/1429) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1428](https://github.com/longhorn/website/pull/1428) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
 | [1427](https://github.com/longhorn/website/pull/1427) | | PR Open |
 | [1426](https://github.com/longhorn/website/pull/1426) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
@@ -68,7 +68,7 @@ The following table contains information about content added to and excluded fro
 | [1384](https://github.com/longhorn/website/pull/1384) | | Has `v1.13` changes but already done |
 | [1383](https://github.com/longhorn/website/pull/1383) | | PR Closed by GitHub  |
 | [1382](https://github.com/longhorn/website/pull/1382) | N/A | Not supported in SUSE Storage |
-| [1381](https://github.com/longhorn/website/pull/1381) | To be | |
+| [1381](https://github.com/longhorn/website/pull/1381) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1380](https://github.com/longhorn/website/pull/1380) | [426](https://github.com/rancher/longhorn-product-docs/pull/426) | |
 | [1379](https://github.com/longhorn/website/pull/1379) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
 | [1378](https://github.com/longhorn/website/pull/1378) | [396](https://github.com/rancher/longhorn-product-docs/pull/396) | |
