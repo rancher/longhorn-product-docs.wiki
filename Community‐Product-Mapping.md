@@ -3,16 +3,16 @@ The following table contains information about content added to and excluded fro
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
 | [1455](https://github.com/longhorn/website/pull/1455) | | PR Open |
-| [1454](https://github.com/longhorn/website/pull/1454) | | PR Open |
+| [1454](https://github.com/longhorn/website/pull/1454) | To be | |
 | [1453](https://github.com/longhorn/website/pull/1453) | To be | |
 | [1452](https://github.com/longhorn/website/pull/1452) | | PR Open |
-| [1451](https://github.com/longhorn/website/pull/1451) | | PR Open |
+| [1451](https://github.com/longhorn/website/pull/1451) | To be | |
 | [1450](https://github.com/longhorn/website/pull/1450) | | PR Open |
 | [1449](https://github.com/longhorn/website/pull/1449) | | PR Open |
 | [1448](https://github.com/longhorn/website/pull/1448) | | To be |
-| [1447](https://github.com/longhorn/website/pull/1447) | | PR Open |
-| [1446](https://github.com/longhorn/website/pull/1446) | | PR Open |
-| [1445](https://github.com/longhorn/website/pull/1445) | | PR Open |
+| [1447](https://github.com/longhorn/website/pull/1447) | To be | |
+| [1446](https://github.com/longhorn/website/pull/1446) | To be | |
+| [1445](https://github.com/longhorn/website/pull/1445) | To be | |
 | [1444](https://github.com/longhorn/website/pull/1444) | | To be |
 | [1443](https://github.com/longhorn/website/pull/1443) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1442](https://github.com/longhorn/website/pull/1442) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
@@ -30,7 +30,7 @@ The following table contains information about content added to and excluded fro
 | [1430](https://github.com/longhorn/website/pull/1430) | N/A | KB Article |
 | [1429](https://github.com/longhorn/website/pull/1429) | [451](https://github.com/rancher/longhorn-product-docs/pull/451) | |
 | [1428](https://github.com/longhorn/website/pull/1428) | [443](https://github.com/rancher/longhorn-product-docs/pull/443) | |
-| [1427](https://github.com/longhorn/website/pull/1427) | | PR Open |
+| [1427](https://github.com/longhorn/website/pull/1427) | To be | |
 | [1426](https://github.com/longhorn/website/pull/1426) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1425](https://github.com/longhorn/website/pull/1425) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
 | [1424](https://github.com/longhorn/website/pull/1424) | [439](https://github.com/rancher/longhorn-product-docs/pull/439) | |
