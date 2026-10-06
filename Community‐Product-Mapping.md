@@ -4,13 +4,13 @@ The following table contains information about content added to and excluded fro
 | --- | --- | --- |
 | [1463](https://github.com/longhorn/website/pull/1463) | | PR Open |
 | [1462](https://github.com/longhorn/website/pull/1462) | | PR Open |
-| [1461](https://github.com/longhorn/website/pull/1461) | | To be |
+| [1461](https://github.com/longhorn/website/pull/1461) | [461](https://github.com/rancher/longhorn-product-docs/pull/461) | |
 | [1460](https://github.com/longhorn/website/pull/1460) | N/A | KB Article |
-| [1459](https://github.com/longhorn/website/pull/1459) | To be | |
+| [1459](https://github.com/longhorn/website/pull/1459) | [461](https://github.com/rancher/longhorn-product-docs/pull/461) | |
 | [1458](https://github.com/longhorn/website/pull/1458) | [455](https://github.com/rancher/longhorn-product-docs/pull/455) | |
 | [1457](https://github.com/longhorn/website/pull/1457) | N/A | PR Closed |
 | [1456](https://github.com/longhorn/website/pull/1456) | [455](https://github.com/rancher/longhorn-product-docs/pull/455) | |
-| [1455](https://github.com/longhorn/website/pull/1455) | To be | |
+| [1455](https://github.com/longhorn/website/pull/1455) | [461](https://github.com/rancher/longhorn-product-docs/pull/461) | |
 | [1454](https://github.com/longhorn/website/pull/1454) | [455](https://github.com/rancher/longhorn-product-docs/pull/455) | |
 | [1453](https://github.com/longhorn/website/pull/1453) | [455](https://github.com/rancher/longhorn-product-docs/pull/455) | |
 | [1452](https://github.com/longhorn/website/pull/1452) | [458](https://github.com/rancher/longhorn-product-docs/pull/458) | |
