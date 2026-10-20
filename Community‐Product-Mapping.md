@@ -5,7 +5,7 @@ The following table contains information about content added to and excluded fro
 | [1468](https://github.com/longhorn/website/pull/1468) | | PR Open |
 | [1467](https://github.com/longhorn/website/pull/1467) | N/A | KB Article |
 | [1466](https://github.com/longhorn/website/pull/1466) | N/A | KB Article |
-| [1465](https://github.com/longhorn/website/pull/1465) | | PR Open |
+| [1465](https://github.com/longhorn/website/pull/1465) | To be | |
 | [1464](https://github.com/longhorn/website/pull/1464) | | PR Open |
 | [1463](https://github.com/longhorn/website/pull/1463) | | PR Open |
 | [1462](https://github.com/longhorn/website/pull/1462) | | PR Open |
