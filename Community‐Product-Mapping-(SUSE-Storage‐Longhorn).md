@@ -9,9 +9,9 @@ The following table contains information about content added to and excluded fro
 | [1484](https://github.com/longhorn/website/pull/1484) | | Draft PR |
 | [1483](https://github.com/longhorn/website/pull/1483) | To be | |
 | [1482](https://github.com/longhorn/website/pull/1482) | | PR Open |
-| [1481](https://github.com/longhorn/website/pull/1481) | To be | |
+| [1481](https://github.com/longhorn/website/pull/1481) | To be, but later | Has `v1.14` changes |
 | [1480](https://github.com/longhorn/website/pull/1480) | | PR Open |
-| [1479](https://github.com/longhorn/website/pull/1479) | To be | |
+| [1479](https://github.com/longhorn/website/pull/1479) | To be, but later | Has `v1.14` changes |
 | [1478](https://github.com/longhorn/website/pull/1478) | [491](https://github.com/rancher/longhorn-product-docs/pull/491) | |
 | [1477](https://github.com/longhorn/website/pull/1477) | | PR Open |
 | [1476](https://github.com/longhorn/website/pull/1476) | [491](https://github.com/rancher/longhorn-product-docs/pull/491) | v`1.12.3` doc creation |
