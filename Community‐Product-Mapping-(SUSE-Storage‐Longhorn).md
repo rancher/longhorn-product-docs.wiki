@@ -5,9 +5,9 @@ The following table contains information about content added to and excluded fro
 | [1488](https://github.com/longhorn/website/pull/1488) | To be, but later | Has `v1.14` changes |
 | [1487](https://github.com/longhorn/website/pull/1487) | To be, but later | `v1.10.6` doc creation |
 | [1486](https://github.com/longhorn/website/pull/1486) | To be, but later | Has `v1.14` changes |
-| [1485](https://github.com/longhorn/website/pull/1485) | To be | |
+| [1485](https://github.com/longhorn/website/pull/1485) | [500](https://github.com/rancher/longhorn-product-docs/pull/500) | |
 | [1484](https://github.com/longhorn/website/pull/1484) | | Draft PR |
-| [1483](https://github.com/longhorn/website/pull/1483) | To be | |
+| [1483](https://github.com/longhorn/website/pull/1483) | [500](https://github.com/rancher/longhorn-product-docs/pull/500) | |
 | [1482](https://github.com/longhorn/website/pull/1482) | | PR Open |
 | [1481](https://github.com/longhorn/website/pull/1481) | To be, but later | Has `v1.14` changes |
 | [1480](https://github.com/longhorn/website/pull/1480) | | PR Open |
@@ -16,7 +16,7 @@ The following table contains information about content added to and excluded fro
 | [1477](https://github.com/longhorn/website/pull/1477) | | PR Open |
 | [1476](https://github.com/longhorn/website/pull/1476) | [491](https://github.com/rancher/longhorn-product-docs/pull/491) | v`1.12.3` doc creation |
 | [1475](https://github.com/longhorn/website/pull/1475) | [488](https://github.com/rancher/longhorn-product-docs/pull/488) | |
-| [1474](https://github.com/longhorn/website/pull/1474) | [], Some part to be | Has `v1.14` changes |
+| [1474](https://github.com/longhorn/website/pull/1474) | [500](https://github.com/rancher/longhorn-product-docs/pull/500), Some part to be | Has `v1.14` changes |
 | [1473](https://github.com/longhorn/website/pull/1473) | | Draft PR |
 | [1472](https://github.com/longhorn/website/pull/1472) | [469](https://github.com/rancher/longhorn-product-docs/pull/469) | |
 | [1471](https://github.com/longhorn/website/pull/1471) | | Draft PR |
