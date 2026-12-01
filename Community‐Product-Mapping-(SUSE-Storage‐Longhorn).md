@@ -2,23 +2,24 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [1487](https://github.com/longhorn/website/pull/1487) | | PR Open |
-| [1486](https://github.com/longhorn/website/pull/1486) | | PR Open |
-| [1485](https://github.com/longhorn/website/pull/1485) | | PR Open |
-| [1484](https://github.com/longhorn/website/pull/1484) | | PR Open |
-| [1483](https://github.com/longhorn/website/pull/1483) | | PR Open |
+| [1488](https://github.com/longhorn/website/pull/1488) | | PR Open |
+| [1487](https://github.com/longhorn/website/pull/1487) | To be | |
+| [1486](https://github.com/longhorn/website/pull/1486) | To be | |
+| [1485](https://github.com/longhorn/website/pull/1485) | To be | |
+| [1484](https://github.com/longhorn/website/pull/1484) | | Draft PR |
+| [1483](https://github.com/longhorn/website/pull/1483) | To be | |
 | [1482](https://github.com/longhorn/website/pull/1482) | | PR Open |
-| [1481](https://github.com/longhorn/website/pull/1481) | | PR Open |
+| [1481](https://github.com/longhorn/website/pull/1481) | To be | |
 | [1480](https://github.com/longhorn/website/pull/1480) | | PR Open |
-| [1479](https://github.com/longhorn/website/pull/1479) | | PR Open |
+| [1479](https://github.com/longhorn/website/pull/1479) | To be | |
 | [1478](https://github.com/longhorn/website/pull/1478) | [491](https://github.com/rancher/longhorn-product-docs/pull/491) | |
 | [1477](https://github.com/longhorn/website/pull/1477) | | PR Open |
 | [1476](https://github.com/longhorn/website/pull/1476) | [491](https://github.com/rancher/longhorn-product-docs/pull/491) | v`1.12.3` doc creation |
 | [1475](https://github.com/longhorn/website/pull/1475) | [488](https://github.com/rancher/longhorn-product-docs/pull/488) | |
-| [1474](https://github.com/longhorn/website/pull/1474) | | PR Open |
-| [1473](https://github.com/longhorn/website/pull/1473) | | PR Open |
+| [1474](https://github.com/longhorn/website/pull/1474) | To be | |
+| [1473](https://github.com/longhorn/website/pull/1473) | | Draft PR |
 | [1472](https://github.com/longhorn/website/pull/1472) | [469](https://github.com/rancher/longhorn-product-docs/pull/469) | |
-| [1471](https://github.com/longhorn/website/pull/1471) | | PR Open |
+| [1471](https://github.com/longhorn/website/pull/1471) | | Draft PR |
 | [1470](https://github.com/longhorn/website/pull/1470) | | PR Open |
 | [1469](https://github.com/longhorn/website/pull/1469) | To be, but later | Has `v1.14` changes |
 | [1468](https://github.com/longhorn/website/pull/1468) | | PR Open |
@@ -27,7 +28,7 @@ The following table contains information about content added to and excluded fro
 | [1465](https://github.com/longhorn/website/pull/1465) | [469](https://github.com/rancher/longhorn-product-docs/pull/469) | |
 | [1464](https://github.com/longhorn/website/pull/1464) | To be, but later | Has `v1.14` changes |
 | [1463](https://github.com/longhorn/website/pull/1463) | [469](https://github.com/rancher/longhorn-product-docs/pull/469) | |
-| [1462](https://github.com/longhorn/website/pull/1462) | | PR Open |
+| [1462](https://github.com/longhorn/website/pull/1462) | N/A | PR Closed |
 | [1461](https://github.com/longhorn/website/pull/1461) | [461](https://github.com/rancher/longhorn-product-docs/pull/461) | |
 | [1460](https://github.com/longhorn/website/pull/1460) | N/A | KB Article |
 | [1459](https://github.com/longhorn/website/pull/1459) | [461](https://github.com/rancher/longhorn-product-docs/pull/461) | |
