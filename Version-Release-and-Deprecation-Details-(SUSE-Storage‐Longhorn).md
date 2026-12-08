@@ -56,6 +56,8 @@ The following table contains information about SUSE Storage (Longhorn) release d
 | `v1.8.x` | 03 Mar 2026 |
 | `v1.7.x` | 04 Sep 2025 |
 
+## Important Links
+
 - [Support Matrix](https://www.suse.com/suse-longhorn/support-matrix/all-supported-versions/longhorn-v1-9-x/)
 - [Product Lifecycle](https://www.suse.com/lifecycle#suse-storage)
 - [Longhorn Release Notes](https://github.com/longhorn/longhorn/tree/master/CHANGELOG)
